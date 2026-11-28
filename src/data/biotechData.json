@@ -9,7 +9,7 @@
         "name": "Molecular Biology",
         "path": "/biotechnology/applications/molecular-biology",
         "description": "Molecular biology opens a window into the tiny biological mechanisms that shape every living organism. It brings together scientific research and advanced laboratory methods to investigate how genetic material and cellular molecules interact, communicate, and influence biological functions.",
-        "image": "/images/applications/molecular-biology.svg",
+        "image": "/images/applications/molecular-biology.avif",
         "subcategories": [
           {
             "slug": "nucleic-acid-purification",
@@ -804,7 +804,7 @@
         "name": "Protein Biology",
         "path": "/biotechnology/applications/protein-biology",
         "description": "Proteins are essential components of living systems, contributing to the structure, activity, and regulation of cells. Protein biology investigates how these molecules are produced, acquire their functional shapes, and interact with other cellular components to support processes such as communication between cells, energy production, and immune defence.",
-        "image": "/images/applications/protein-biology.svg",
+        "image": "/images/applications/protein-biology.jpg",
         "subcategories": [
           {
             "slug": "extraction",
@@ -1947,7 +1947,7 @@
         "name": "Cell Culture",
         "path": "/biotechnology/applications/cell-culture",
         "description": "Cell culture provides researchers with a way to maintain and investigate living cells in a carefully managed laboratory environment. By supplying suitable nutrients, growth media, and environmental conditions, scientists can support cell survival, development, and multiplication outside the organism from which the cells originate.",
-        "image": "/images/applications/cell-culture.svg",
+        "image": "/images/applications/cell-cultures.jpg",
         "subcategories": [
           {
             "slug": "cell-culture-plasticware",
@@ -3315,7 +3315,7 @@
         "name": "Analytical Chemistry",
         "path": "/biotechnology/applications/analytical-chemistry",
         "description": "Analytical chemistry helps researchers discover what a material contains and determine the quantity of its individual chemical constituents. Through carefully designed laboratory investigations, scientists can examine the composition, purity, and characteristics of samples with accuracy and consistency.",
-        "image": "/images/applications/analytical-chemistry.svg",
+        "image": "/images/applications/analytical-chemistryy.avif",
         "subcategories": [
           {
             "slug": "hplc-columns-and-uplc",
@@ -4196,7 +4196,7 @@
         "name": "Organic Synthesis",
         "path": "/biotechnology/applications/organic-synthesis",
         "description": "Organic synthesis enables scientists to create new carbon-based molecules by combining simpler chemical substances through carefully planned reactions. By selecting suitable starting materials, reaction conditions, and chemical pathways, researchers can develop compounds with specific structures and characteristics for further study and practical use.",
-        "image": "/images/applications/organic-synthesis.svg",
+        "image": "/images/applications/organic-synthesiss.jpg",
         "subcategories": [
           {
             "slug": "amino-acids-resins-and-reagents-for-peptide-synthesis",
@@ -4277,7 +4277,7 @@
         "name": "Material Science",
         "path": "/biotechnology/applications/material-science",
         "description": "Materials science explores how different materials are formed, how their internal structures influence their behaviour, and how they can be improved for specific applications. By examining materials at microscopic and atomic scales, researchers can better understand characteristics such as durability, thermal stability, electrical performance, strength, and resistance to environmental conditions.",
-        "image": "/images/applications/material-science.svg",
+        "image": "/images/applications/material-science.jpg",
         "subcategories": [
           {
             "slug": "high-purity-metals-and-alloys",
@@ -4334,7 +4334,7 @@
         "name": "Filtration",
         "path": "/biotechnology/applications/filtration",
         "description": "Filtration is a separation technique used to remove unwanted particles from fluids by directing a mixture through a material designed to retain selected components. Depending on the application, filter media such as membranes, fibrous materials, and porous surfaces can be used to achieve the required level of separation.",
-        "image": "/images/applications/filtration.svg",
+        "image": "/images/applications/filtration.avif",
         "subcategories": [
           {
             "slug": "filter-paper",
@@ -4383,7 +4383,7 @@
         "name": "Water Purification System (WPS)",
         "path": "/biotechnology/applications/water-purification",
         "description": "LightCells Solutions offers laboratory water purification solutions designed to meet the varying water quality requirements of modern scientific environments. Our range supports the preparation of purified and ultrapure water for laboratories involved in pharmaceutical development, clinical testing, academic studies, industrial processes, and scientific research.",
-        "image": "/images/applications/water-purification.svg",
+        "image": "/images/applications/water-purification.jpeg",
         "subcategories": [
           {
             "slug": "milli-q-lab-water-purification-systems",
@@ -4416,13 +4416,13 @@
   "equipment": {
     "basePath": "/biotechnology/equipment",
     "title": "Laboratory Equipment",
-    "description": "",
+    "description": "Laboratory equipment includes specialized instruments designed for specific functions, such as sample observation (microscopes), separation (centrifuges), temperature control (chillers), cell culture (CO₂ incubators), environmental testing (stability chambers), and precise weighing (analytical balances). These instruments support accurate measurements, reliable experiments, and safe laboratory operations.",
     "items": [
       {
         "slug": "liquid-nitrogen-containers",
         "name": "Liquid Nitrogen Containers",
         "path": "/biotechnology/equipment/liquid-nitrogen-containers",
-        "description": "",
+        "description": "Liquid nitrogen containers are specially insulated vessels designed to safely store and transport liquid nitrogen at approximately -196°C. Their vacuum-insulated construction minimizes heat transfer and nitrogen evaporation, making them essential for cryopreservation, biological sample storage, and cryogenic research.",
         "image": "/images/equipment/liquid-nitrogen-containers.svg",
         "products": []
       },
@@ -4430,7 +4430,7 @@
         "slug": "ultra-low-temperature-freezers",
         "name": "Ultra Low Temperature Freezers",
         "path": "/biotechnology/equipment/ultra-low-temperature-freezers",
-        "description": "",
+        "description": "Ultra-low temperature freezers (ULT freezers) are specialized storage units that maintain temperatures typically between -40°C and -80°C to preserve sensitive biological materials. They are widely used for long-term storage of enzymes, vaccines, cell cultures, and research samples, helping prevent degradation and maintain sample integrity.",
         "image": "/images/equipment/ultra-low-temperature-freezers.svg",
         "products": []
       },
@@ -4438,7 +4438,7 @@
         "slug": "electrophoresis-units",
         "name": "Electrophoresis Units",
         "path": "/biotechnology/equipment/electrophoresis-units",
-        "description": "",
+        "description": "Electrophoresis is a laboratory technique used to separate molecules such as DNA, RNA, and proteins based on their size and electrical charge using an electric field. The molecules migrate through a gel or other supporting medium at different rates, allowing them to be separated and analyzed. It is widely used in molecular biology, biochemistry, and genetics for DNA analysis, protein characterization, and biomolecule purification.",
         "image": "/images/equipment/electrophoresis-units.svg",
         "products": []
       },
@@ -4446,7 +4446,7 @@
         "slug": "centrifuges",
         "name": "Centrifuges",
         "path": "/biotechnology/equipment/centrifuges",
-        "description": "",
+        "description": "Centrifuges are laboratory instruments used to separate components of a mixture based on their density by rotating samples at high speeds. During centrifugation, denser particles move outward and form a pellet at the bottom of the tube, while lighter components remain in the supernatant. Centrifuges are widely used in biology, chemistry, and medical research for separating blood components, isolating DNA and RNA, and preparing proteins for analysis.",
         "image": "/images/equipment/centrifuges.svg",
         "products": []
       },
@@ -4454,7 +4454,7 @@
         "slug": "balances",
         "name": "Balances",
         "path": "/biotechnology/equipment/balances",
-        "description": "",
+        "description": "Weighing balances are laboratory instruments designed to measure the mass of substances and materials with high precision. Available in digital and mechanical designs, they provide accurate measurements for sample preparation, chemical formulation, and experimental procedures. Weighing balances are essential in research, quality control, and analytical laboratories, where precise measurements help ensure consistency and reliable results.",
         "image": "/images/equipment/balances.svg",
         "products": []
       },
