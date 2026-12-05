@@ -9,13 +9,35 @@ export default function EquipmentHome() {
   return (
     <section className="data-page">
 
-      {/* Main Heading and Description */}
-      <div className="category-page-heading">
-        <h1>{title}</h1>
+      {/* Main Heading, Description and Get A Quote Button */}
+      <div
+        className="category-page-heading-layout"
+        style={{
+          display: "flex",
+          justifyContent: "space-between",
+          alignItems: "center",
+          gap: "20px",
+          flexWrap: "wrap",
+        }}
+      >
+        <div
+          className="category-page-heading"
+          style={{ flex: "1 1 300px" }}
+        >
+          <h1>{title}</h1>
 
-        {description && (
-          <p>{description}</p>
-        )}
+          {description && (
+            <p>{description}</p>
+          )}
+        </div>
+
+        <Link
+          to="/biotechnology/getaquote"
+          className="category-quote-button"
+        
+        >
+          Get A Quote →
+        </Link>
       </div>
 
       {/* Equipment Cards */}

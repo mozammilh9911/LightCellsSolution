@@ -407,17 +407,17 @@ export default function BiotechnologyContact() {
                   <div>
                     <h4>Support Desk</h4>
 
-                    <p>
+                   <p>
+                      <a href="tel:+91-9711666358">
+                        +91-9711666358
+                      </a>
+                    </p>
+                     <p>
+                      
                       <a href="tel:+91-9999966358">
                         +91-9999966358
                       </a>
                       
-                    </p>
-
-                    <p>
-                      <a href="tel:+91-9711666358">
-                        +91-9711666358
-                      </a>
                     </p>
                     <p>
                       Monday – Saturday

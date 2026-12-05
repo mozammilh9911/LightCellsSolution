@@ -25,22 +25,35 @@ export default function EquipmentPage() {
   return (
     <section className="data-page">
 
-      {/* Breadcrumb */}
-      <nav className="breadcrumb">
-        <Link to="/biotechnology/equipment">
-          Laboratory Equipment
+      {/* Main Heading, Description and Get A Quote Button */}
+      <div
+        className="category-page-heading-layout"
+        style={{
+          display: "flex",
+          justifyContent: "space-between",
+          alignItems: "center",
+          gap: "20px",
+          flexWrap: "wrap",
+        }}
+      >
+        <div
+          className="category-page-heading"
+          style={{ flex: "1 1 300px" }}
+        >
+          <h1>{eq.name}</h1>
+
+          {eq.description && (
+            <p>{eq.description}</p>
+          )}
+        </div>
+
+        <Link
+          to="/biotechnology/getaquote"
+          className="category-quote-button"
+         
+        >
+          Get A Quote →
         </Link>
-        {" / "}
-        <span>{eq.name}</span>
-      </nav>
-
-      {/* Main Heading and Description */}
-      <div className="category-page-heading">
-        <h1>{eq.name}</h1>
-
-        {eq.description && (
-          <p>{eq.description}</p>
-        )}
       </div>
 
       {/* Equipment Image */}

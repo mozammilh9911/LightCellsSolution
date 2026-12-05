@@ -4410,7 +4410,65 @@
             "items": []
           }
         ]
+      },  
+    {
+        "slug": "laboratory-equipment",
+        "name": "Laboratory Equipment",
+        "path": "/biotechnology/applications/laboratory-equipment",
+ 
+    "description": "Laboratory equipment includes specialized instruments designed for specific functions, such as sample observation (microscopes), separation (centrifuges), temperature control (chillers), cell culture (CO₂ incubators), environmental testing (stability chambers), and precise weighing (analytical balances). These instruments support accurate measurements, reliable experiments, and safe laboratory operations.",
+    "image": "/images/applications/filtration.avif",
+        "subcategories": [
+          {
+        "slug": "liquid-nitrogen-containers",
+        "name": "Liquid Nitrogen Containers",
+        "path": "/biotechnology/equipment/liquid-nitrogen-containers",
+        "description": "Liquid nitrogen containers are specially insulated vessels designed to safely store and transport liquid nitrogen at approximately -196°C. Their vacuum-insulated construction minimizes heat transfer and nitrogen evaporation, making them essential for cryopreservation, biological sample storage, and cryogenic research.",
+        "image": "/images/equipment/liquid-nitrogen-containers.svg",
+        "products": []
+      },
+      {
+        "slug": "ultra-low-temperature-freezers",
+        "name": "Ultra Low Temperature Freezers",
+        "path": "/biotechnology/equipment/ultra-low-temperature-freezers",
+        "description": "Ultra-low temperature freezers (ULT freezers) are specialized storage units that maintain temperatures typically between -40°C and -80°C to preserve sensitive biological materials. They are widely used for long-term storage of enzymes, vaccines, cell cultures, and research samples, helping prevent degradation and maintain sample integrity.",
+        "image": "/images/equipment/ultra-low-temperature-freezers.svg",
+        "products": []
+      },
+      {
+        "slug": "electrophoresis-units",
+        "name": "Electrophoresis Units",
+        "path": "/biotechnology/equipment/electrophoresis-units",
+        "description": "Electrophoresis is a laboratory technique used to separate molecules such as DNA, RNA, and proteins based on their size and electrical charge using an electric field. The molecules migrate through a gel or other supporting medium at different rates, allowing them to be separated and analyzed. It is widely used in molecular biology, biochemistry, and genetics for DNA analysis, protein characterization, and biomolecule purification.",
+        "image": "/images/equipment/electrophoresis-units.svg",
+        "products": []
+      },
+      {
+        "slug": "centrifuges",
+        "name": "Centrifuges",
+        "path": "/biotechnology/equipment/centrifuges",
+        "description": "Centrifuges are laboratory instruments used to separate components of a mixture based on their density by rotating samples at high speeds. During centrifugation, denser particles move outward and form a pellet at the bottom of the tube, while lighter components remain in the supernatant. Centrifuges are widely used in biology, chemistry, and medical research for separating blood components, isolating DNA and RNA, and preparing proteins for analysis.",
+        "image": "/images/equipment/centrifuges.svg",
+        "products": []
+      },
+      {
+        "slug": "balances",
+        "name": "Balances",
+        "path": "/biotechnology/equipment/balances",
+        "description": "Weighing balances are laboratory instruments designed to measure the mass of substances and materials with high precision. Available in digital and mechanical designs, they provide accurate measurements for sample preparation, chemical formulation, and experimental procedures. Weighing balances are essential in research, quality control, and analytical laboratories, where precise measurements help ensure consistency and reliable results.",
+        "image": "/images/equipment/balances.svg",
+        "products": []
+      },
+      {
+        "slug": "magnetic-stirrers",
+        "name": "Magnetic Stirrers",
+        "path": "/biotechnology/equipment/magnetic-stirrers",
+        "description": "",
+        "image": "/images/equipment/magnetic-stirrers.svg",
+        "products": []
       }
+    ]
+  }
     ]
   },
   "equipment": {

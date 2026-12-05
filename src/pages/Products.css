@@ -1,5 +1,6 @@
+
 /* ==============================================
-   BACKGROUND & PAGE THEME (LIGHT MODE AFTER CAROUSEL)
+   BACKGROUND & PAGE THEME
 ============================================== */
 
 :root {
@@ -12,30 +13,39 @@
   --accent-cyan: #0284c7;
 }
 
-/* Set the page background below the carousel to light */
-.products-edge-page {
-  width: 100%;
-  background-color: var(--bg-light);
-  color: var(--text-main-light);
+* {
+  box-sizing: border-box;
 }
 
-/* Full Bleed Layout Wrapper for Carousel */
-.carousel-bleed-wrapper {
-  width: 100vw;
-  position: relative;
-  left: 50%;
-  right: 50%;
-  margin-left: -50vw;
-  margin-right: -50vw;
+.products-edge-page {
+  width: 100%;
+  max-width: 100%;
+  background-color: var(--bg-light);
+  color: var(--text-main-light);
+  overflow-x: clip;
 }
 
 .edge-container {
+  width: 100%;
   max-width: 1400px;
   margin: 0 auto;
   padding: 0 2rem;
 }
 
-/* Floating Control Panel overlapping Carousel and Light Section */
+/* ==============================================
+   FULL WIDTH CAROUSEL
+============================================== */
+
+.carousel-bleed-wrapper {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ==============================================
+   CATALOGUE CONTROL PANEL
+============================================== */
+
 .catalog-control-panel {
   position: relative;
   z-index: 20;
@@ -50,38 +60,55 @@
 @keyframes catalog-search-highlight {
   0%, 35% {
     border-color: #2563eb;
-    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.3), 0 20px 40px rgba(0, 0, 0, 0.08);
+    box-shadow:
+      0 0 0 4px rgba(37, 99, 235, 0.3),
+      0 20px 40px rgba(0, 0, 0, 0.08);
   }
+
   100% {
     border-color: var(--border-light);
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08), 0 0 15px rgba(37, 99, 235, 0.05);
+    box-shadow:
+      0 20px 40px rgba(0, 0, 0, 0.08),
+      0 0 15px rgba(37, 99, 235, 0.05);
   }
 }
 
 .glass-control-bar {
-  background: rgba(255, 255, 255, 0.95);
+  width: 100%;
+  background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   border: 1px solid var(--border-light);
   border-radius: 20px;
   padding: 1.25rem 1.5rem;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08), 0 0 15px rgba(37, 99, 235, 0.05);
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.08),
+    0 0 15px rgba(37, 99, 235, 0.05);
   display: flex;
   flex-direction: column;
   gap: 1.2rem;
 }
 
+/* ==============================================
+   SEARCH BAR
+============================================== */
+
 .search-box-wrapper {
   position: relative;
   display: flex;
   align-items: center;
+  width: 100%;
+  min-width: 0;
 }
 
 .search-box-wrapper input {
   width: 100%;
+  min-width: 0;
+  min-height: 48px;
   background: #f1f5f9;
   border: 1px solid var(--border-light);
   color: var(--text-main-light);
-  padding: 0.9rem 1rem 0.9rem 3rem;
+  padding: 0.9rem 3rem;
   border-radius: 12px;
   font-size: 0.95rem;
   outline: none;
@@ -94,24 +121,50 @@
   box-shadow: 0 0 15px rgba(37, 99, 235, 0.15);
 }
 
+.search-icon {
+  position: absolute;
+  left: 1rem;
+  font-size: 1.1rem;
+  pointer-events: none;
+}
+
+.clear-search {
+  position: absolute;
+  right: 1rem;
+  background: none;
+  border: none;
+  color: var(--text-muted-light);
+  cursor: pointer;
+  font-size: 1rem;
+  min-width: 32px;
+  min-height: 32px;
+}
+
+/* ==============================================
+   CATEGORY FILTERS
+============================================== */
+
 .category-pills {
   display: flex;
-  gap: 0.75rem;
-  overflow-x: auto;
-  padding-bottom: 0.25rem;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  width: 100%;
+  min-width: 0;
 }
 
 .pill-btn {
   background: #f1f5f9;
   border: 1px solid var(--border-light);
   color: var(--text-muted-light);
-  padding: 0.6rem 1.2rem;
+  padding: 0.65rem 1.2rem;
   border-radius: 30px;
   font-size: 0.85rem;
   font-weight: 600;
   cursor: pointer;
   white-space: nowrap;
   transition: all 0.3s ease;
+  min-height: 40px;
 }
 
 .pill-btn:hover {
@@ -126,24 +179,12 @@
   box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
 }
 
-.search-icon {
-  position: absolute;
-  left: 1rem;
-  font-size: 1.1rem;
-}
+/* ==============================================
+   PRODUCTS SECTION
+============================================== */
 
-.clear-search {
-  position: absolute;
-  right: 1rem;
-  background: none;
-  border: none;
-  color: var(--text-muted-light);
-  cursor: pointer;
-}
-
-/* Filter Pills (Light Mode) */
-/* Product Cards Section (Light Mode) */
 .edge-products-section {
+  width: 100%;
   padding: 4rem 0;
   background-color: var(--bg-light);
 }
@@ -155,6 +196,7 @@
 .results-count {
   color: var(--text-muted-light);
   font-size: 0.95rem;
+  line-height: 1.6;
 }
 
 .results-count span {
@@ -162,13 +204,20 @@
   font-weight: 700;
 }
 
+/* ==============================================
+   PRODUCT GRID
+============================================== */
+
 .edge-product-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 2rem;
+  width: 100%;
+  align-items: stretch;
 }
 
 .modern-product-card {
+  min-width: 0;
   background: var(--bg-card-light);
   border: 1px solid var(--border-light);
   border-radius: 20px;
@@ -182,17 +231,26 @@
 .modern-product-card:hover {
   transform: translateY(-8px);
   border-color: #cbd5e1;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08), 0 0 20px rgba(37, 99, 235, 0.1);
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.08),
+    0 0 20px rgba(37, 99, 235, 0.1);
 }
+
+/* ==============================================
+   PRODUCT IMAGE
+============================================== */
 
 .card-image-box {
   position: relative;
+  width: 100%;
   height: 220px;
   overflow: hidden;
   background: #f1f5f9;
+  flex-shrink: 0;
 }
 
 .card-image-box img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -207,6 +265,7 @@
   position: absolute;
   top: 1rem;
   left: 1rem;
+  max-width: calc(100% - 2rem);
   background: rgba(255, 255, 255, 0.9);
   backdrop-filter: blur(8px);
   color: var(--primary-blue);
@@ -218,11 +277,20 @@
   z-index: 2;
 }
 
+.image-overlay-glow {
+  pointer-events: none;
+}
+
+/* ==============================================
+   PRODUCT CONTENT
+============================================== */
+
 .card-content-box {
   padding: 1.5rem;
   flex: 1;
   display: flex;
   flex-direction: column;
+  min-width: 0;
 }
 
 .category-tag {
@@ -232,28 +300,38 @@
   text-transform: uppercase;
   letter-spacing: 1px;
   margin-bottom: 0.5rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
 }
 
 .product-title {
   font-size: 1.15rem;
   color: var(--text-main-light);
   font-weight: 700;
-  margin-bottom: 0.75rem;
+  margin: 0 0 0.75rem;
   line-height: 1.3;
+  overflow-wrap: anywhere;
 }
 
 .product-desc {
   color: var(--text-muted-light);
   font-size: 0.88rem;
   line-height: 1.6;
+  overflow-wrap: anywhere;
 }
+
+/* ==============================================
+   PRODUCT ACTION BUTTON
+============================================== */
 
 .card-action-bar {
   padding: 1rem 1.5rem 1.5rem;
+  width: 100%;
 }
 
 .btn-cyan-glow {
   width: 100%;
+  min-height: 44px;
   background: linear-gradient(135deg, #2563eb, #10b981);
   color: #fff;
   border: none;
@@ -271,14 +349,53 @@
   transform: translateY(-2px);
 }
 
-/* Full Bleed Download Banner */
+.btn-cyan-glow:disabled {
+  cursor: wait;
+  opacity: 0.7;
+  transform: none;
+}
+
+.full-width {
+  width: 100%;
+}
+
+/* ==============================================
+   EMPTY SEARCH STATE
+============================================== */
+
+.empty-catalog-state {
+  width: 100%;
+  text-align: center;
+  padding: 3rem 1.5rem;
+  color: var(--text-muted-light);
+}
+
+.empty-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.reset-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #2563eb, #10b981);
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ==============================================
+   FULL WIDTH CATALOGUE BANNER
+============================================== */
+
 .catalogue-banner-bleed {
-  width: 100vw;
+  width: 100%;
   position: relative;
-  left: 50%;
-  right: 50%;
-  margin-left: -50vw;
-  margin-right: -50vw;
   background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
   padding: 4rem 0;
   margin-top: 2rem;
@@ -292,6 +409,11 @@
   gap: 2rem;
 }
 
+.banner-info {
+  flex: 1 1 300px;
+  min-width: 0;
+}
+
 .banner-info .mini-tag {
   color: #38bdf8;
   font-weight: 700;
@@ -301,15 +423,21 @@
 
 .banner-info h2 {
   font-size: 2rem;
+  line-height: 1.25;
   color: #fff;
   margin: 0.5rem 0;
+  overflow-wrap: anywhere;
 }
 
 .banner-info p {
   color: #94a3b8;
+  line-height: 1.7;
 }
 
 .btn-glass-download {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   background: rgba(255, 255, 255, 0.1);
   backdrop-filter: blur(12px);
   border: 1px solid rgba(255, 255, 255, 0.2);
@@ -319,6 +447,7 @@
   font-weight: 700;
   cursor: pointer;
   transition: all 0.3s ease;
+  text-align: center;
 }
 
 .btn-glass-download:hover {
@@ -326,11 +455,15 @@
   color: #0f172a;
 }
 
-/* Modal Overlay */
+/* ==============================================
+   INQUIRY MODAL
+============================================== */
+
 .glass-modal-backdrop {
   position: fixed;
   inset: 0;
   overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
   background: rgba(15, 23, 42, 0.6);
   backdrop-filter: blur(8px);
   display: flex;
@@ -358,11 +491,44 @@
   overscroll-behavior: contain;
 }
 
+.modal-close {
+  position: absolute;
+  top: 1.2rem;
+  right: 1.2rem;
+  background: none;
+  border: none;
+  color: var(--text-muted-light);
+  font-size: 1.2rem;
+  cursor: pointer;
+  min-width: 36px;
+  min-height: 36px;
+}
+
+.modal-header {
+  padding-right: 2rem;
+}
+
+.modal-header h3 {
+  color: var(--text-main-light);
+  margin-top: 0.2rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.modal-tag {
+  font-size: 0.75rem;
+  color: var(--primary-blue);
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
 .inquiry-status-message {
   margin: 1rem 0;
   padding: 0.8rem 1rem;
   border-radius: 10px;
   font-size: 0.9rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
 }
 
 .inquiry-status-message.success {
@@ -377,40 +543,12 @@
   border: 1px solid #fecaca;
 }
 
-.btn-cyan-glow:disabled {
-  cursor: wait;
-  opacity: 0.7;
-  transform: none;
-}
-
-.modal-close {
-  position: absolute;
-  top: 1.2rem;
-  right: 1.2rem;
-  background: none;
-  border: none;
-  color: var(--text-muted-light);
-  font-size: 1.2rem;
-  cursor: pointer;
-}
-
-.modal-header h3 {
-  color: var(--text-main-light);
-  margin-top: 0.2rem;
-}
-
-.modal-tag {
-  font-size: 0.75rem;
-  color: var(--primary-blue);
-  font-weight: 700;
-  letter-spacing: 1px;
-}
-
 .form-field {
   display: flex;
   flex-direction: column;
   gap: 0.4rem;
   margin-bottom: 1.2rem;
+  min-width: 0;
 }
 
 .form-field label {
@@ -421,12 +559,21 @@
 
 .form-field input,
 .form-field textarea {
+  width: 100%;
+  min-width: 0;
   background: #f8fafc;
   border: 1px solid var(--border-light);
   color: var(--text-main-light);
   padding: 0.8rem;
   border-radius: 10px;
   outline: none;
+  font: inherit;
+  font-size: 0.9rem;
+}
+
+.form-field textarea {
+  resize: vertical;
+  min-height: 100px;
 }
 
 .inquiry-honeypot {
@@ -437,4 +584,340 @@
 .form-field textarea:focus {
   border-color: var(--primary-blue);
   background: #ffffff;
+}
+
+/* ==============================================
+   LARGE LAPTOPS
+============================================== */
+
+@media (max-width: 1200px) {
+  .edge-container {
+    max-width: 1100px;
+    padding: 0 1.5rem;
+  }
+
+  .edge-product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+/* ==============================================
+   TABLETS
+============================================== */
+
+@media (max-width: 900px) {
+  .edge-container {
+    padding: 0 1.25rem;
+  }
+
+  .catalog-control-panel {
+    margin-top: -35px;
+  }
+
+  .glass-control-bar {
+    padding: 1.1rem;
+    gap: 1rem;
+  }
+
+  .edge-products-section {
+    padding: 3rem 0;
+  }
+
+  .edge-product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  .card-image-box {
+    height: 210px;
+  }
+
+  .catalogue-banner-bleed {
+    padding: 3rem 0;
+  }
+
+  .banner-info h2 {
+    font-size: 1.75rem;
+  }
+}
+
+/* ==============================================
+   MOBILE DEVICES
+============================================== */
+
+@media (max-width: 600px) {
+  .edge-container {
+    padding: 0 1rem;
+  }
+
+  .catalog-control-panel {
+    margin-top: -22px;
+    scroll-margin-top: 16px;
+  }
+
+  .glass-control-bar {
+    padding: 1rem;
+    border-radius: 16px;
+    gap: 1rem;
+  }
+
+  .search-box-wrapper input {
+    min-height: 48px;
+    padding: 0.8rem 2.8rem;
+    font-size: 0.9rem;
+  }
+
+  .category-pills {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 0.55rem;
+    padding: 0.1rem 0 0.6rem;
+    scrollbar-width: thin;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .category-pills::-webkit-scrollbar {
+    height: 4px;
+  }
+
+  .category-pills::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+  }
+
+  .pill-btn {
+    flex: 0 0 auto;
+    padding: 0.65rem 1rem;
+    font-size: 0.78rem;
+    min-height: 42px;
+  }
+
+  .edge-products-section {
+    padding: 2.5rem 0;
+  }
+
+  .catalog-status-header {
+    margin-bottom: 1.25rem;
+  }
+
+  .results-count {
+    font-size: 0.85rem;
+  }
+
+  .edge-product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .modern-product-card {
+    border-radius: 15px;
+  }
+
+  .modern-product-card:hover {
+    transform: none;
+  }
+
+  .card-image-box {
+    height: 160px;
+  }
+
+  .badge-neon {
+    top: 0.6rem;
+    left: 0.6rem;
+    padding: 0.25rem 0.55rem;
+    font-size: 0.65rem;
+  }
+
+  .card-content-box {
+    padding: 0.9rem;
+  }
+
+  .category-tag {
+    font-size: 0.65rem;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.4rem;
+  }
+
+  .product-title {
+    font-size: 0.95rem;
+    line-height: 1.35;
+    margin-bottom: 0.5rem;
+  }
+
+  .product-desc {
+    font-size: 0.78rem;
+    line-height: 1.5;
+  }
+
+  .card-action-bar {
+    padding: 0.2rem 0.9rem 1rem;
+  }
+
+  .btn-cyan-glow {
+    min-height: 42px;
+    padding: 0.7rem 0.5rem;
+    font-size: 0.8rem;
+  }
+
+  .catalogue-banner-bleed {
+    padding: 2.5rem 0;
+    margin-top: 1rem;
+  }
+
+  .catalogue-banner-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.5rem;
+  }
+
+  .banner-info {
+    flex-basis: auto;
+  }
+
+  .banner-info h2 {
+    font-size: 1.5rem;
+  }
+
+  .banner-info p {
+    font-size: 0.9rem;
+  }
+
+  .btn-glass-download {
+    width: 100%;
+    min-height: 48px;
+    padding: 0.9rem 1rem;
+  }
+
+  .glass-modal-backdrop {
+    padding: 0.65rem;
+  }
+
+  .glass-modal-card {
+    max-height: calc(100vh - 1.3rem);
+    max-height: calc(100dvh - 1.3rem);
+    border-radius: 18px;
+    padding: 1.4rem 1rem;
+  }
+
+  .modal-close {
+    top: 0.8rem;
+    right: 0.7rem;
+  }
+
+  .modal-header {
+    padding-right: 1.8rem;
+  }
+
+  .modal-header h3 {
+    font-size: 1.2rem;
+  }
+
+  .form-field {
+    margin-bottom: 1rem;
+  }
+
+  .empty-catalog-state {
+    padding: 2rem 1rem;
+  }
+}
+
+/* ==============================================
+   SMALL MOBILE DEVICES
+============================================== */
+
+@media (max-width: 380px) {
+  .edge-container {
+    padding: 0 0.75rem;
+  }
+
+  .glass-control-bar {
+    padding: 0.8rem;
+  }
+
+  .edge-product-grid {
+    gap: 0.7rem;
+  }
+
+  .card-image-box {
+    height: 135px;
+  }
+
+  .card-content-box {
+    padding: 0.75rem;
+  }
+
+  .product-title {
+    font-size: 0.88rem;
+  }
+
+  .product-desc {
+    font-size: 0.74rem;
+  }
+
+  .card-action-bar {
+    padding: 0.2rem 0.75rem 0.8rem;
+  }
+
+  .btn-cyan-glow {
+    font-size: 0.74rem;
+  }
+
+  .banner-info h2 {
+    font-size: 1.35rem;
+  }
+
+  .glass-modal-card {
+    padding: 1.2rem 0.85rem;
+  }
+}
+
+/* ==============================================
+   VERY SMALL SCREENS
+============================================== */
+
+@media (max-width: 320px) {
+  .edge-product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card-image-box {
+    height: 190px;
+  }
+
+  .product-title {
+    font-size: 1rem;
+  }
+
+  .product-desc {
+    font-size: 0.85rem;
+  }
+}
+
+/* ==============================================
+   REDUCED MOTION ACCESSIBILITY
+============================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .modern-product-card,
+  .card-image-box img,
+  .btn-cyan-glow,
+  .btn-glass-download,
+  .pill-btn {
+    transition: none;
+  }
+
+  .modern-product-card:hover {
+    transform: none;
+  }
+
+  .modern-product-card:hover .card-image-box img {
+    transform: none;
+  }
+
+  .catalog-control-panel.is-highlighted .glass-control-bar {
+    animation: none;
+  }
 }

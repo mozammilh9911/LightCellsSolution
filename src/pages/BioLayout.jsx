@@ -14,7 +14,8 @@ import {
   useLocation,
 } from "react-router-dom";
 
-import "./Biotechnology.css";
+import "./BioLayout.css";
+
 import MobileBottomNav from "./MobileBottomNav";
 
 import {
@@ -43,11 +44,7 @@ function buildSearchItems(items, type, parentCategory = "") {
     };
 
     const childItems = item.children?.length
-      ? buildSearchItems(
-          item.children,
-          type,
-          currentCategory
-        )
+      ? buildSearchItems(item.children, type, currentCategory)
       : [];
 
     return [currentItem, ...childItems];
@@ -67,10 +64,6 @@ function BiotechnologySearch({ isBiotechnologySection }) {
   const inputRef = useRef(null);
 
   const location = useLocation();
-
-  /* =========================================
-     LOAD PRODUCTS FROM PUBLIC JSON
-  ========================================= */
 
   useEffect(() => {
     let isMounted = true;
@@ -99,10 +92,6 @@ function BiotechnologySearch({ isBiotechnologySection }) {
       isMounted = false;
     };
   }, []);
-
-  /* =========================================
-     PREPARE ALL SEARCHABLE ITEMS
-  ========================================= */
 
   const searchableItems = useMemo(() => {
     const applicationItems = buildSearchItems(
@@ -134,10 +123,6 @@ function BiotechnologySearch({ isBiotechnologySection }) {
     ];
   }, [productsData]);
 
-  /* =========================================
-     FILTER SEARCH RESULTS
-  ========================================= */
-
   const filteredResults = useMemo(() => {
     const query = searchQuery.trim().toLowerCase();
 
@@ -160,28 +145,16 @@ function BiotechnologySearch({ isBiotechnologySection }) {
     });
   }, [searchQuery, searchableItems]);
 
-  /* =========================================
-     FOCUS INPUT WHEN SEARCH OPENS
-  ========================================= */
-
   useEffect(() => {
     if (isSearchOpen) {
       inputRef.current?.focus();
     }
   }, [isSearchOpen]);
 
-  /* =========================================
-     CLOSE SEARCH WHEN ROUTE CHANGES
-  ========================================= */
-
   useEffect(() => {
     setIsSearchOpen(false);
     setSearchQuery("");
   }, [location.pathname]);
-
-  /* =========================================
-     OUTSIDE CLICK AND ESCAPE HANDLING
-  ========================================= */
 
   useEffect(() => {
     if (!isSearchOpen) {
@@ -205,32 +178,14 @@ function BiotechnologySearch({ isBiotechnologySection }) {
       }
     };
 
-    document.addEventListener(
-      "mousedown",
-      handleOutsideClick
-    );
-
-    document.addEventListener(
-      "keydown",
-      handleEscape
-    );
+    document.addEventListener("mousedown", handleOutsideClick);
+    document.addEventListener("keydown", handleEscape);
 
     return () => {
-      document.removeEventListener(
-        "mousedown",
-        handleOutsideClick
-      );
-
-      document.removeEventListener(
-        "keydown",
-        handleEscape
-      );
+      document.removeEventListener("mousedown", handleOutsideClick);
+      document.removeEventListener("keydown", handleEscape);
     };
   }, [isSearchOpen]);
-
-  /* =========================================
-     DO NOT DISPLAY OUTSIDE BIOTECHNOLOGY
-  ========================================= */
 
   if (!isBiotechnologySection) {
     return null;
@@ -243,8 +198,6 @@ function BiotechnologySearch({ isBiotechnologySection }) {
 
   return (
     <div className="bio-search" ref={searchRef}>
-      {/* SEARCH ICON */}
-
       <button
         type="button"
         className="bio-search-toggle"
@@ -274,8 +227,6 @@ function BiotechnologySearch({ isBiotechnologySection }) {
           <path d="m20 20-4-4" />
         </svg>
       </button>
-
-      {/* SEARCH PANEL */}
 
       {isSearchOpen && (
         <div className="bio-search-panel">
@@ -316,8 +267,6 @@ function BiotechnologySearch({ isBiotechnologySection }) {
               ×
             </button>
           </div>
-
-          {/* SEARCH RESULTS */}
 
           {searchQuery.trim() !== "" && (
             <div className="bio-search-results">
@@ -422,10 +371,7 @@ function MobileNavigationItems({ items, closeMenu }) {
                 <summary>{item.name}</summary>
 
                 <div className="drawer-nested">
-                  <Link
-                    to={item.path}
-                    onClick={closeMenu}
-                  >
+                  <Link to={item.path} onClick={closeMenu}>
                     View {item.name}
                   </Link>
 
@@ -436,10 +382,7 @@ function MobileNavigationItems({ items, closeMenu }) {
                 </div>
               </details>
             ) : (
-              <Link
-                to={item.path}
-                onClick={closeMenu}
-              >
+              <Link to={item.path} onClick={closeMenu}>
                 {item.name}
               </Link>
             )}
@@ -462,7 +405,7 @@ function LightCellsLogo({ compact = false }) {
       }`}
     >
       <img
-        src="/images/lightcells_logo_capital_L_5_15.png"
+        src="/images/lightcells_logo.svg"
         alt="LightCells Solutions"
         className="lightcells-logo-img"
       />
@@ -478,26 +421,51 @@ export default function BioLayout() {
   const { pathname, hash } = useLocation();
 
   const isBiotechnologySection =
+    pathname === "/" ||
+    pathname.toLowerCase() === "/contact" ||
     pathname.startsWith("/biotechnology");
 
   const isInformationPage =
     pathname.toLowerCase() === "/information";
 
   const isCenteredMainNav = [
-    "/",
     "/about",
-    "/contact",
   ].includes(pathname.toLowerCase());
 
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-  // CLOSE DRAWER WHEN ROUTE CHANGES.
+  /* =========================================
+     SEO CANONICAL URL
+  ========================================= */
+
+  useEffect(() => {
+    const normalizedPath =
+      pathname.replace(/\/+$/, "") || "/";
+
+    const canonicalPath =
+      normalizedPath.toLowerCase() === "/biotechnology"
+        ? "/"
+        : normalizedPath;
+
+    const canonicalUrl =
+      `${window.location.origin}${canonicalPath}`;
+
+    let canonicalLink = document.querySelector(
+      'link[rel="canonical"]'
+    );
+
+    if (!canonicalLink) {
+      canonicalLink = document.createElement("link");
+      canonicalLink.setAttribute("rel", "canonical");
+      document.head.appendChild(canonicalLink);
+    }
+
+    canonicalLink.setAttribute("href", canonicalUrl);
+  }, [pathname]);
 
   useEffect(() => {
     setIsMenuOpen(false);
   }, [pathname]);
-
-  // CLOSE DRAWER USING ESCAPE KEY.
 
   useEffect(() => {
     const handleEscape = (event) => {
@@ -509,16 +477,11 @@ export default function BioLayout() {
     document.addEventListener("keydown", handleEscape);
 
     return () => {
-      document.removeEventListener(
-        "keydown",
-        handleEscape
-      );
+      document.removeEventListener("keydown", handleEscape);
     };
   }, []);
 
   const closeMenu = () => setIsMenuOpen(false);
-
-  // SCROLL TO SECTION.
 
   const scrollToSection = (sectionId) => {
     document.getElementById(sectionId)?.scrollIntoView({
@@ -526,8 +489,6 @@ export default function BioLayout() {
       block: "start",
     });
   };
-
-  // PAGE SCROLL MANAGEMENT.
 
   useLayoutEffect(() => {
     if (hash) {
@@ -549,18 +510,14 @@ export default function BioLayout() {
       <header
         className={`bio-navbar site-header${
           isBiotechnologySection ? "" : " home-navbar"
-        }${
-          isCenteredMainNav ? " centered-main-nav" : ""
-        }`}
+        }${isCenteredMainNav ? " centered-main-nav" : ""}`}
       >
         {/* HAMBURGER */}
 
         <button
           type="button"
           className="menu-toggle"
-          onClick={() =>
-            setIsMenuOpen((open) => !open)
-          }
+          onClick={() => setIsMenuOpen((open) => !open)}
           aria-label={
             isMenuOpen
               ? "Close navigation"
@@ -575,7 +532,10 @@ export default function BioLayout() {
         {/* LOGO */}
 
         <div className="logo">
-          <Link to="/" aria-label="LightCells Solutions home">
+          <Link
+            to="/"
+            aria-label="LightCells Solutions home"
+          >
             <LightCellsLogo />
           </Link>
         </div>
@@ -584,15 +544,15 @@ export default function BioLayout() {
 
         <ul className="nav-links desktop-navigation">
           <li>
-            <NavLink to="/">Home</NavLink>
+            <NavLink to="/" end>
+              Home
+            </NavLink>
           </li>
 
-          {/* HOME PAGE NAVIGATION */}
-
-          {pathname === "/" || pathname === "/about" ? (
+          {pathname === "/about" ? (
             <>
               <li>
-                <NavLink to="/biotechnology">
+                <NavLink to="/">
                   Life Sciences
                 </NavLink>
               </li>
@@ -647,7 +607,7 @@ export default function BioLayout() {
 
                   <li>
                     <NavLink
-                      to="/biotechnology/#advanced-scientific-divisions"
+                      to="/#advanced-scientific-divisions"
                       onClick={() =>
                         scrollToSection(
                           "advanced-scientific-divisions"
@@ -663,6 +623,29 @@ export default function BioLayout() {
                   <li>
                     <NavLink to="/biotechnology/products">
                       Products
+                    </NavLink>
+                  </li>
+
+                  {/* INFORMATION TECHNOLOGY */}
+
+                  <li>
+                    <NavLink to="/Information">
+                      Information Technology
+                    </NavLink>
+                  </li>
+
+                  {/* FORCE THE SECOND ROW TO START HERE */}
+
+                  <li
+                    className="nav-row-break"
+                    aria-hidden="true"
+                  />
+
+                  {/* SECOND ROW */}
+
+                  <li>
+                    <NavLink to="/biotechnology/getaquote">
+                      Get A Quote
                     </NavLink>
                   </li>
                 </>
@@ -726,7 +709,7 @@ export default function BioLayout() {
                     isInformationPage
                       ? "/Information#it-about-section"
                       : isBiotechnologySection
-                        ? "/biotechnology#about-section"
+                        ? "/#about-section"
                         : "/about"
                   }
                   onClick={(event) => {
@@ -748,18 +731,16 @@ export default function BioLayout() {
                   About
                 </NavLink>
               </li>
+              
             </>
           )}
         </ul>
 
         {/* HEADER ACTIONS */}
-        
 
         <div className="header-actions">
           <BiotechnologySearch
-            isBiotechnologySection={
-              isBiotechnologySection
-            }
+            isBiotechnologySection={isBiotechnologySection}
           />
 
           <Link
@@ -827,14 +808,9 @@ export default function BioLayout() {
             </summary>
 
             <div className="drawer-submenu">
-              <Link
-                to="/biotechnology"
-                onClick={closeMenu}
-              >
+              <Link to="/" onClick={closeMenu}>
                 Overview
               </Link>
-
-              {/* APPLICATIONS */}
 
               <details>
                 <summary>Applications</summary>
@@ -846,8 +822,6 @@ export default function BioLayout() {
                   />
                 </div>
               </details>
-
-              {/* LABORATORY EQUIPMENT */}
 
               <details>
                 <summary>Laboratory Equipment</summary>
@@ -868,7 +842,14 @@ export default function BioLayout() {
               </Link>
 
               <Link
-                to="/biotechnology#advanced-scientific-divisions"
+                to="/biotechnology/getaquote"
+                onClick={closeMenu}
+              >
+                Get A Quote
+              </Link>
+
+              <Link
+                to="/#advanced-scientific-divisions"
                 onClick={closeMenu}
               >
                 Services
@@ -978,9 +959,7 @@ export default function BioLayout() {
             </p>
 
             <p>
-              <Link to="/biotechnology">
-                Life Sciences
-              </Link>
+              <Link to="/">Life Sciences</Link>
             </p>
 
             <p>
@@ -1012,6 +991,12 @@ export default function BioLayout() {
                     Products
                   </Link>
                 </p>
+
+                <p>
+                  <Link to="/biotechnology/getaquote">
+                    Get A Quote
+                  </Link>
+                </p>
               </>
             )}
 
@@ -1030,13 +1015,14 @@ export default function BioLayout() {
             </p>
 
             <p>
-              <a href="tel:+919999966358">
-                +91-9999966358
-              </a>
-            </p>
-            <p>
               <a href="tel:+919711666358">
                 +91-9711666358
+              </a>
+            </p>
+
+            <p>
+              <a href="tel:+919999966358">
+                +91-9999966358
               </a>
             </p>
           </div>

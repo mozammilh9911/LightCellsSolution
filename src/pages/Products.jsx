@@ -30,7 +30,7 @@ export default function ProductsPage() {
 
   const selectedProductFromUrl = searchParams.get("product") || "";
 
-  // Fetch products from the public JSON file
+  // Fetch products
   useEffect(() => {
     fetch(`${import.meta.env.BASE_URL}products.json`)
       .then((response) => {
@@ -49,7 +49,7 @@ export default function ProductsPage() {
       });
   }, []);
 
-  // Apply product search received from the Biotechnology header search
+  // Apply search received from Biotechnology header
   useEffect(() => {
     if (selectedProductFromUrl) {
       setSearchQuery(selectedProductFromUrl);
@@ -57,7 +57,7 @@ export default function ProductsPage() {
     }
   }, [selectedProductFromUrl]);
 
-  // Handle product inquiry form submission
+  // Handle inquiry submission
   const handleInquirySubmit = async (event) => {
     event.preventDefault();
     setInquiryStatus("submitting");
@@ -83,7 +83,7 @@ export default function ProductsPage() {
             Accept: "application/json",
           },
           body: JSON.stringify(payload),
-        },
+        }
       );
 
       const result = await response.json();
@@ -95,25 +95,25 @@ export default function ProductsPage() {
         throw new Error(
           typeof result.message === "string"
             ? result.message
-            : "The inquiry could not be sent. Please try again.",
+            : "The inquiry could not be sent. Please try again."
         );
       }
 
       setInquiryStatus("success");
       setInquiryMessage(
-        "Your query has been sent successfully. You will be contacted in a few minutes.",
+        "Your query has been sent successfully. You will be contacted in a few minutes."
       );
     } catch (error) {
       setInquiryStatus("error");
       setInquiryMessage(
         error instanceof Error
           ? error.message
-          : "The inquiry could not be sent. Please try again.",
+          : "The inquiry could not be sent. Please try again."
       );
     }
   };
 
-  // Scroll to catalogue search when arriving from header search
+  // Scroll to search when arriving from header search
   useEffect(() => {
     if (hash !== "#catalog-search") return;
 
@@ -125,34 +125,40 @@ export default function ProductsPage() {
     searchInputRef.current?.focus({ preventScroll: true });
   }, [hash]);
 
-  // Filter products by category, name, description, and tag
+  // Search ALL products regardless of selected category.
+  // Apply category filtering only when the search field is empty.
   const filteredProducts = useMemo(() => {
     const normalizedQuery = searchQuery.trim().toLowerCase();
 
+    // When searching, search the entire catalogue.
+    if (normalizedQuery) {
+      return productsData.filter((product) => {
+        return (
+          product.name?.toLowerCase().includes(normalizedQuery) ||
+          product.description?.toLowerCase().includes(normalizedQuery) ||
+          product.category?.toLowerCase().includes(normalizedQuery) ||
+          product.tag?.toLowerCase().includes(normalizedQuery)
+        );
+      });
+    }
+
+    // When not searching, show the selected category.
     return productsData.filter((product) => {
-      const matchesCategory =
+      return (
         selectedCategory === "All Products" ||
-        product.category === selectedCategory;
-
-      const matchesSearch =
-        !normalizedQuery ||
-        product.name?.toLowerCase().includes(normalizedQuery) ||
-        product.description?.toLowerCase().includes(normalizedQuery) ||
-        product.category?.toLowerCase().includes(normalizedQuery) ||
-        product.tag?.toLowerCase().includes(normalizedQuery);
-
-      return matchesCategory && matchesSearch;
+        product.category === selectedCategory
+      );
     });
   }, [productsData, selectedCategory, searchQuery]);
 
   return (
     <div className="products-edge-page">
-      {/* 1. Full-bleed Carousel Banner */}
+      {/* 1. Carousel Banner */}
       <div className="carousel-bleed-wrapper">
         <Carousel />
       </div>
 
-      {/* 2. Floating Glassmorphism Controls Section */}
+      {/* 2. Search and Category Controls */}
       <section
         id="catalog-search"
         className={`catalog-control-panel${
@@ -161,14 +167,13 @@ export default function ProductsPage() {
       >
         <div className="edge-container">
           <div className="glass-control-bar">
-            {/* Search Input with Neon Accent */}
             <div className="search-box-wrapper">
               <span className="search-icon">🔍</span>
 
               <input
                 ref={searchInputRef}
                 type="text"
-                placeholder="Search precision instruments, glassware, equipment..."
+                placeholder="Search all products, instruments, glassware, equipment..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
               />
@@ -178,6 +183,7 @@ export default function ProductsPage() {
                   className="clear-search"
                   onClick={() => setSearchQuery("")}
                   type="button"
+                  aria-label="Clear search"
                 >
                   ✕
                 </button>
@@ -202,12 +208,15 @@ export default function ProductsPage() {
         </div>
       </section>
 
-      {/* 3. Edge-to-Edge Products Showcase */}
+      {/* 3. Products Showcase */}
       <main className="edge-products-section">
         <div className="edge-container">
           <div className="catalog-status-header">
             <p className="results-count">
               Showing <span>{filteredProducts.length}</span> catalogue items
+              {searchQuery.trim() && (
+                <> for "<strong>{searchQuery.trim()}</strong>" across all categories</>
+              )}
             </p>
           </div>
 
@@ -222,7 +231,7 @@ export default function ProductsPage() {
               <div className="empty-icon">🧪</div>
               <h3>No items match your search</h3>
               <p>
-                Try a different keyword or category to browse the catalogue.
+                Try a different keyword to browse the complete product catalogue.
               </p>
 
               <button
@@ -278,7 +287,7 @@ export default function ProductsPage() {
         </div>
       </main>
 
-      {/* 4. Full-bleed Interactive Catalogue Download Section */}
+      {/* 4. Catalogue Information Section */}
       <section className="catalogue-banner-bleed">
         <div className="edge-container">
           <div className="catalogue-banner-inner">
@@ -296,7 +305,7 @@ export default function ProductsPage() {
               type="button"
               onClick={() =>
                 alert(
-                  "Catalogue requests are not connected in this preview yet.",
+                  "Catalogue requests are not connected in this preview yet."
                 )
               }
             >
@@ -306,7 +315,7 @@ export default function ProductsPage() {
         </div>
       </section>
 
-      {/* 5. Glassmorphism Modal Overlay */}
+      {/* 5. Product Inquiry Modal */}
       {inquiryProduct && (
         <div
           className="glass-modal-backdrop"

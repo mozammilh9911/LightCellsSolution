@@ -46,64 +46,50 @@ export default function AppPage() {
   return (
     <section className="data-page">
 
-      {/* Breadcrumb */}
-      <nav className="breadcrumb">
-        <Link to="/biotechnology/applications">
-          Applications
+      {/* Main Heading, Description and Get A Quote Button */}
+      <div
+        className="category-page-heading-layout"
+        style={{
+          display: "flex",
+          justifyContent: "space-between",
+          alignItems: "center",
+          gap: "20px",
+          flexWrap: "wrap",
+        }}
+      >
+        <div
+          className="category-page-heading"
+          style={{ flex: "1 1 300px" }}
+        >
+          <h1>{page.name}</h1>
+
+          {page.description && (
+            <p>{page.description}</p>
+          )}
+        </div>
+
+        <Link
+          to="/biotechnology/getaquote"
+          className="category-quote-button"
+         
+        >
+          Get A Quote →
         </Link>
-
-        {cat && (
-          <>
-            {" / "}
-            <Link to={cat.path}>{cat.name}</Link>
-          </>
-        )}
-
-        {sub && (
-          <>
-            {" / "}
-            <Link to={sub.path}>{sub.name}</Link>
-          </>
-        )}
-
-        {item && (
-          <>
-            {" / "}
-            <span>{item.name}</span>
-          </>
-        )}
-      </nav>
-
-      {/* Main Heading and Description */}
-      <div className="category-page-heading">
-        <h1>{page.name}</h1>
-
-        {page.description && (
-          <p>{page.description}</p>
-        )}
       </div>
-
-      {/* Current Page Image */}
-    
-       
-      
 
       {/* Dynamic Child Cards */}
       {children.length > 0 ? (
         <div className="category-cards-grid">
-
           {children.map((child, index) => (
             <article
               className="category-card"
               key={child.slug || child.path || child.name}
             >
-
               <div className={`category-card-header color-${index % 6}`}>
                 <h2>{child.name}</h2>
               </div>
 
               <div className="category-card-body">
-
                 {child.image && (
                   <div className="category-card-image-wrapper">
                     <img
@@ -125,11 +111,9 @@ export default function AppPage() {
                     Explore →
                   </Link>
                 )}
-
               </div>
             </article>
           ))}
-
         </div>
       ) : (
         <p className="coming-soon">
