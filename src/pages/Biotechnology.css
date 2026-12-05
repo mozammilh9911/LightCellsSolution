@@ -1,5 +1,4 @@
 
-
 /* =========================================================
    LIGHT CELLS SOLUTIONS - BIOTECHNOLOGY PAGE
    Complete responsive stylesheet
@@ -419,13 +418,17 @@
   line-height: 1.7;
 }
 
+/* Centered circular arrow button at the bottom of each card */
+
 .biotechnology-page .styled-circle-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  align-self: center;
   width: 42px;
   height: 42px;
-  margin-top: auto;
+  margin: auto auto 0;
+  flex-shrink: 0;
   border-radius: 50%;
   background: linear-gradient(135deg, #2563eb, #1d4ed8);
   color: #ffffff;

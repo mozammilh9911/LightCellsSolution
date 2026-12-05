@@ -7,9 +7,10 @@
   width: 100%;
   max-width: 1400px;
   margin: 0 auto;
-  padding: 50px 40px 70px;
+  padding: 35px 30px 55px;
   box-sizing: border-box;
   color: #10264c;
+  background: #ffffff;
 }
 
 /* =====================================
@@ -23,7 +24,7 @@
   align-items: center;
   gap: 20px;
   flex-wrap: wrap;
-  margin-bottom: 40px;
+  margin-bottom: 30px;
   box-sizing: border-box;
 }
 
@@ -42,12 +43,11 @@
 }
 
 .category-page-heading h1 {
-  margin: 0 0 20px;
-  font-size: 38px;
+  margin: 0 0 15px;
+  font-size: 36px;
   font-weight: 700;
   line-height: 1.25;
   color: #10264c;
-  text-align: left;
 }
 
 .category-page-heading p {
@@ -55,16 +55,9 @@
   max-width: 1000px;
   margin: 0;
   color: #52647c;
-  font-size: 19px;
-  font-weight: 400;
-  line-height: 1.8;
-  text-align: left;
-  letter-spacing: 0.1px;
+  font-size: 18px;
+  line-height: 1.7;
 }
-
-/* =====================================
-   GET A QUOTE BUTTON
-===================================== */
 
 /* =====================================
    GET A QUOTE BUTTON
@@ -76,19 +69,12 @@
   justify-content: center;
   border: none;
   padding: 12px 24px;
-  color: #fff;
-  background: linear-gradient(
-    135deg,
-    
-    #059669
-  );
+  color: #ffffff;
+  background: linear-gradient(135deg, #059669, #047857);
   cursor: pointer;
   border-radius: 12px;
   font-weight: 600;
   font-size: 16px;
-
-  
-
   text-decoration: none;
   white-space: nowrap;
   flex-shrink: 0;
@@ -96,15 +82,10 @@
 }
 
 .category-quote-button:hover {
-  background: linear-gradient(
-    135deg,
-  
-    #059669
-  );
-
-  color: #fff;
+  background: linear-gradient(135deg, #047857, #065f46);
+  color: #ffffff;
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.25);
+  box-shadow: 0 6px 18px rgba(5, 150, 105, 0.22);
 }
 
 /* =====================================
@@ -113,13 +94,13 @@
 
 .category-cards-grid {
   width: 100%;
+  max-width: 1060px;
+  margin: 0 auto;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 28px;
-
   padding: 35px;
   box-sizing: border-box;
-
   background: #e7f1fb;
   border-radius: 24px;
 }
@@ -131,14 +112,11 @@
 .category-card {
   display: flex;
   flex-direction: column;
-
   min-width: 0;
   height: 100%;
   overflow: hidden;
-
   background: #ffffff;
   border-radius: 24px;
-
   transition:
     transform 0.3s ease,
     box-shadow 0.3s ease;
@@ -146,7 +124,7 @@
 
 .category-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.10);
+  box-shadow: 0 12px 30px rgba(16, 38, 76, 0.12);
 }
 
 /* =====================================
@@ -156,11 +134,9 @@
 .category-card-header {
   min-height: 172px;
   padding: 30px;
-
   display: flex;
   flex-direction: column;
   justify-content: center;
-
   box-sizing: border-box;
 }
 
@@ -183,7 +159,10 @@
 
 /* =====================================
    CATEGORY HEADER COLORS
+   EACH CATEGORY HAS ITS OWN COLOR
 ===================================== */
+
+/* Molecular Biology */
 
 .category-card-header.color-0 {
   background: #a9e2f8;
@@ -193,24 +172,63 @@
   color: #10264c;
 }
 
+.category-card-header.color-0 span {
+  color: #10264c;
+}
+
+/* Protein Biology */
+
 .category-card-header.color-1 {
   background: #071b59;
 }
+
+.category-card-header.color-1 h2,
+.category-card-header.color-1 span {
+  color: #ffffff;
+}
+
+/* Cell Culture */
 
 .category-card-header.color-2 {
   background: #344f98;
 }
 
+.category-card-header.color-2 h2,
+.category-card-header.color-2 span {
+  color: #ffffff;
+}
+
+/* Fourth Category */
+
 .category-card-header.color-3 {
   background: #102663;
 }
+
+.category-card-header.color-3 h2,
+.category-card-header.color-3 span {
+  color: #ffffff;
+}
+
+/* Fifth Category */
 
 .category-card-header.color-4 {
   background: #7e1b42;
 }
 
+.category-card-header.color-4 h2,
+.category-card-header.color-4 span {
+  color: #ffffff;
+}
+
+/* Sixth Category */
+
 .category-card-header.color-5 {
   background: #147d70;
+}
+
+.category-card-header.color-5 h2,
+.category-card-header.color-5 span {
+  color: #ffffff;
 }
 
 /* =====================================
@@ -219,16 +237,14 @@
 
 .category-card-body {
   flex: 1;
-
   display: flex;
   flex-direction: column;
   align-items: center;
-
   padding: 24px;
   gap: 16px;
-
   text-align: center;
   box-sizing: border-box;
+  background: #ffffff;
 }
 
 /* =====================================
@@ -238,12 +254,11 @@
 .category-card-image-wrapper {
   width: 100%;
   height: 190px;
-
   display: flex;
   align-items: center;
   justify-content: center;
-
   overflow: hidden;
+  background: #ffffff;
 }
 
 .category-card-image {
@@ -261,12 +276,10 @@
   width: 100%;
   min-height: 75px;
   margin: 0;
-
   color: #142b50;
   font-size: 17px;
   font-weight: 400;
   line-height: 1.7;
-
   overflow-wrap: break-word;
 }
 
@@ -288,20 +301,15 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-
   margin-top: auto;
   padding: 11px 35px;
-
   border: 2px solid #0874ed;
   border-radius: 20px;
-
   color: #0758b5;
   background: transparent;
-
   text-decoration: none;
   font-size: 16px;
   font-weight: 600;
-
   transition: all 0.3s ease;
 }
 
@@ -316,11 +324,12 @@
 
 @media (max-width: 1200px) {
   .data-page {
-    padding: 45px 30px 60px;
+    padding: 35px 25px 45px;
   }
 
   .category-cards-grid {
-    gap: 24px;
+    max-width: 1000px;
+    gap: 22px;
     padding: 28px;
   }
 
@@ -343,11 +352,11 @@
 
 @media (max-width: 1024px) {
   .data-page {
-    padding: 40px 25px 55px;
+    padding: 30px 25px 45px;
   }
 
   .category-page-heading-layout {
-    margin-bottom: 35px;
+    margin-bottom: 28px;
   }
 
   .category-page-heading h1 {
@@ -355,12 +364,11 @@
   }
 
   .category-page-heading p {
-    max-width: 850px;
-    font-size: 18px;
-    line-height: 1.75;
+    font-size: 17px;
   }
 
   .category-cards-grid {
+    max-width: 850px;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 24px;
     padding: 25px;
@@ -379,6 +387,10 @@
     height: 180px;
   }
 
+  .category-card-body {
+    padding: 20px;
+  }
+
   .category-card-description {
     font-size: 16px;
   }
@@ -390,13 +402,13 @@
 
 @media (max-width: 600px) {
   .data-page {
-    padding: 30px 15px 45px;
+    padding: 25px 15px 40px;
   }
 
   .category-page-heading-layout {
     align-items: flex-start;
     gap: 18px;
-    margin-bottom: 28px;
+    margin-bottom: 25px;
   }
 
   .category-page-heading {
@@ -413,7 +425,6 @@
   .category-page-heading p {
     font-size: 16px;
     line-height: 1.7;
-    text-align: left;
   }
 
   .category-quote-button {
@@ -423,6 +434,7 @@
   }
 
   .category-cards-grid {
+    max-width: 100%;
     grid-template-columns: minmax(0, 1fr);
     gap: 22px;
     padding: 15px;
@@ -473,7 +485,7 @@
 
 @media (max-width: 380px) {
   .data-page {
-    padding: 25px 12px 40px;
+    padding: 22px 12px 35px;
   }
 
   .category-page-heading h1 {

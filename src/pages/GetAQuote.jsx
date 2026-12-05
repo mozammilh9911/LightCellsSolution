@@ -11,8 +11,7 @@ function GetAQuote() {
     phone: "",
     company: "",
     product: [],
-    quantity: "",
-    message: "",
+    otherProducts: "",
   });
 
   const [searchTerm, setSearchTerm] = useState("");
@@ -27,6 +26,16 @@ function GetAQuote() {
     setFormData((prevData) => ({
       ...prevData,
       [name]: value,
+    }));
+  };
+
+  // Allow only numbers and + - ( ) in phone number
+  const handlePhoneChange = (e) => {
+    const value = e.target.value.replace(/[^0-9+\-()]/g, "");
+
+    setFormData((prevData) => ({
+      ...prevData,
+      phone: value,
     }));
   };
 
@@ -56,7 +65,7 @@ function GetAQuote() {
     };
   }, []);
 
-  // Search products by name, ID, label or specification
+  // Search products
   const filteredProducts = products.filter((product) => {
     const searchValue = searchTerm.toLowerCase();
 
@@ -83,7 +92,7 @@ function GetAQuote() {
     });
   };
 
-  // Remove a selected product
+  // Remove selected product
   const removeProduct = (productId) => {
     setFormData((prevData) => ({
       ...prevData,
@@ -115,8 +124,7 @@ function GetAQuote() {
       phone: "",
       company: "",
       product: [],
-      quantity: "",
-      message: "",
+      otherProducts: "",
     });
 
     setSearchTerm("");
@@ -148,28 +156,13 @@ function GetAQuote() {
       {/* QUOTE FORM SECTION */}
       <section className="quote-main-section">
         <div className="quote-container">
-          <div className="quote-intro">
-            <span className="quote-section-label">
-              REQUEST A QUOTE
-            </span>
 
-            <h2>
-              Let's discuss your <span>requirements</span>
-            </h2>
-
-            <p>
-              Complete the form below with your details and
-              requirements. Our team will get in touch with you.
-            </p>
-          </div>
-
-          {/* FORM */}
           <div className="quote-form-layout">
             <div className="quote-form-wrapper">
+
               <form className="quote-form" onSubmit={handleSubmit}>
-                <h3>
-                  Request a Quick & Reliable Quotation
-                </h3>
+
+                <h3>Request a Quick & Reliable Quotation</h3>
 
                 <p className="quote-form-subtitle">
                   Please provide your details and product
@@ -180,9 +173,7 @@ function GetAQuote() {
 
                   {/* FIRST NAME */}
                   <div className="quote-field">
-                    <label htmlFor="firstName">
-                      First Name *
-                    </label>
+                    <label htmlFor="firstName">First Name</label>
 
                     <input
                       type="text"
@@ -191,15 +182,13 @@ function GetAQuote() {
                       placeholder="Enter your first name"
                       value={formData.firstName}
                       onChange={handleChange}
-                      required
+                      maxLength={100}
                     />
                   </div>
 
                   {/* LAST NAME */}
                   <div className="quote-field">
-                    <label htmlFor="lastName">
-                      Last Name *
-                    </label>
+                    <label htmlFor="lastName">Last Name</label>
 
                     <input
                       type="text"
@@ -208,15 +197,13 @@ function GetAQuote() {
                       placeholder="Enter your last name"
                       value={formData.lastName}
                       onChange={handleChange}
-                      required
+                      maxLength={100}
                     />
                   </div>
 
                   {/* EMAIL */}
                   <div className="quote-field quote-full-width">
-                    <label htmlFor="email">
-                      Email Address *
-                    </label>
+                    <label htmlFor="email">Email Address</label>
 
                     <input
                       type="email"
@@ -225,15 +212,12 @@ function GetAQuote() {
                       placeholder="Enter your email address"
                       value={formData.email}
                       onChange={handleChange}
-                      required
                     />
                   </div>
 
                   {/* PHONE */}
                   <div className="quote-field quote-full-width">
-                    <label htmlFor="phone">
-                      Phone Number *
-                    </label>
+                    <label htmlFor="phone">Phone Number</label>
 
                     <input
                       type="tel"
@@ -241,15 +225,14 @@ function GetAQuote() {
                       name="phone"
                       placeholder="Enter your phone number"
                       value={formData.phone}
-                      onChange={handleChange}
-                      required
+                      onChange={handlePhoneChange}
                     />
                   </div>
 
                   {/* COMPANY */}
                   <div className="quote-field quote-full-width">
                     <label htmlFor="company">
-                      Company / Institution *
+                      Company / Institution
                     </label>
 
                     <input
@@ -259,7 +242,6 @@ function GetAQuote() {
                       placeholder="Enter your company or institution name"
                       value={formData.company}
                       onChange={handleChange}
-                      required
                     />
                   </div>
 
@@ -268,9 +250,7 @@ function GetAQuote() {
                     className="quote-field quote-full-width"
                     ref={productDropdownRef}
                   >
-                    <label>
-                      Products Required *
-                    </label>
+                    <label>Products Required</label>
 
                     <div className="product-multiselect">
 
@@ -394,44 +374,28 @@ function GetAQuote() {
                     </div>
                   </div>
 
-                  {/* QUANTITY */}
+                  {/* OTHER PRODUCTS */}
                   <div className="quote-field quote-full-width">
-                    <label htmlFor="quantity">
-                      Required Quantity
+                    <label htmlFor="otherProducts">
+                      Other Products (Please specify)
                     </label>
 
                     <input
                       type="text"
-                      id="quantity"
-                      name="quantity"
-                      placeholder="Enter required quantity"
-                      value={formData.quantity}
+                      id="otherProducts"
+                      name="otherProducts"
+                      placeholder="Specify any other products you require"
+                      value={formData.otherProducts}
                       onChange={handleChange}
-                    />
-                  </div>
-
-                  {/* MESSAGE */}
-                  <div className="quote-field quote-full-width">
-                    <label htmlFor="message">
-                      Message / Product Requirements *
-                    </label>
-
-                    <textarea
-                      id="message"
-                      name="message"
-                      placeholder="Please describe your product requirements, specifications or any additional information..."
-                      value={formData.message}
-                      onChange={handleChange}
-                      required
                     />
                   </div>
 
                 </div>
 
+                {/* SUBMIT BUTTON */}
                 <button
                   type="submit"
                   className="quote-submit-button"
-                  disabled={formData.product.length === 0}
                 >
                   Submit Quote Request
                   <span>→</span>
@@ -441,9 +405,11 @@ function GetAQuote() {
                   Your information will only be used to respond
                   to your quotation request.
                 </p>
+
               </form>
             </div>
           </div>
+
         </div>
       </section>
     </div>

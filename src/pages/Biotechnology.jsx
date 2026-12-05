@@ -422,7 +422,8 @@ export default function Biotechnology() {
         </div>
       </section>
 
-      {/* 5. ADVANCED SCIENTIFIC DIVISIONS */}
+      
+      {/* 5. ADVANCED SCIENTIFIC DIVISIONS & SERVICES */}
       <section
         id="advanced-scientific-divisions"
         className={`stylish-boxes-section${
@@ -441,16 +442,16 @@ export default function Biotechnology() {
             </h2>
 
             <p>
-              Explore research services, technical support, and laboratory
-              equipment care.
+              Explore research services, technical support, laboratory
+              solutions, and equipment care.
             </p>
           </div>
 
           <div className="stylish-boxes-grid">
-            {STYLISH_BOXES_DATA.map((box) => (
-              <div className="stylish-grid-box" key={box.id}>
 
-                {/* First row: Icon and title */}
+            {/* ADVANCED SCIENTIFIC DIVISIONS */}
+            {STYLISH_BOXES_DATA.map((box) => (
+              <div className="stylish-grid-box" key={`division-${box.id}`}>
                 <div className="stylish-box-header">
                   <div className="box-icon-wrap">
                     {box.icon}
@@ -461,85 +462,93 @@ export default function Biotechnology() {
                   </h3>
                 </div>
 
-                {/* Second row: Full-width description */}
                 <p className="stylish-box-desc">
                   {box.description}
                 </p>
-
               </div>
             ))}
+
+            {/* SERVICES - ADDED TO THE SAME GRID */}
+            <Link
+              to="/biotechnology/#advanced-scientific-divisions"
+              className="stylish-grid-box service-card"
+              key="service-implementation"
+            >
+              <div className="stylish-box-header">
+                <div className="box-icon-wrap">⚙️</div>
+
+                <h3 className="stylish-box-title">
+                  Implementation
+                </h3>
+              </div>
+
+              <p className="stylish-box-desc">
+                Plan LIMS, ELN, and scientific data workflows around your
+                laboratory processes.
+              </p>
+            </Link>
+
+            <Link
+              to="/biotechnology/#advanced-scientific-divisions"
+              className="stylish-grid-box service-card"
+              key="service-validation"
+            >
+              <div className="stylish-box-header">
+                <div className="box-icon-wrap">✓</div>
+
+                <h3 className="stylish-box-title">
+                  Validation
+                </h3>
+              </div>
+
+              <p className="stylish-box-desc">
+                Organize documentation, system testing, and validation
+                activities for laboratory workflows.
+              </p>
+            </Link>
+
+            <Link
+              to="/biotechnology/#advanced-scientific-divisions"
+              className="stylish-grid-box service-card"
+              key="service-consulting"
+            >
+              <div className="stylish-box-header">
+                <div className="box-icon-wrap">💡</div>
+
+                <h3 className="stylish-box-title">
+                  Consulting
+                </h3>
+              </div>
+
+              <p className="stylish-box-desc">
+                Get guidance on laboratory technology, product selection,
+                and research workflows.
+              </p>
+            </Link>
+
+            <Link
+              to="/biotechnology/#advanced-scientific-divisions"
+              className="stylish-grid-box service-card"
+              key="service-automation"
+            >
+              <div className="stylish-box-header">
+                <div className="box-icon-wrap">🤖</div>
+
+                <h3 className="stylish-box-title">
+                  Automation
+                </h3>
+              </div>
+
+              <p className="stylish-box-desc">
+                Identify repetitive tasks and explore practical opportunities
+                to streamline lab work.
+              </p>
+            </Link>
+
           </div>
         </div>
       </section>
 
-      {/* 6. SERVICES SECTION */}
-      <section className="services-section">
-        <h2>Our Services</h2>
-
-        <div className="services-grid">
-
-          <div className="service-card">
-            <h3>Implementation</h3>
-
-            <p>
-              Plan LIMS, ELN, and scientific data workflows around your
-              laboratory processes.
-            </p>
-
-            <Link to="/biotechnology/#advanced-scientific-divisions">
-              <button className="read-more-btn">
-                Learn More
-              </button>
-            </Link>
-          </div>
-
-          <div className="service-card">
-            <h3>Validation</h3>
-
-            <p>
-              Organize documentation, system testing, and validation
-              activities for laboratory workflows.
-            </p>
-
-            <Link to="/biotechnology/#advanced-scientific-divisions">
-              <button className="read-more-btn">
-                Learn More
-              </button>
-            </Link>
-          </div>
-
-          <div className="service-card">
-            <h3>Consulting</h3>
-
-            <p>
-              Get guidance on laboratory technology, product selection,
-              and research workflows.
-            </p>
-
-            <Link to="/biotechnology/#advanced-scientific-divisions">
-              <button className="read-more-btn">
-                Learn More
-              </button>
-            </Link>
-          </div>
-
-          <div className="service-card">
-            <h3>Automation</h3>
-
-            <p>
-              Identify repetitive tasks and explore practical opportunities
-              to streamline lab work.
-            </p>
-
-            <Link to="/biotechnology/#advanced-scientific-divisions">
-              <button className="read-more-btn">
-                Learn More
-              </button>
-            </Link>
-          </div>
-
-        </div>
-      </section>
 
       {/* 7. STATS SECTION */}
       {/*
