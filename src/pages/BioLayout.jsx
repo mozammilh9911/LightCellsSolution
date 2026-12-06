@@ -413,6 +413,9 @@ function LightCellsLogo({ compact = false }) {
   );
 }
 
+const GOOGLE_MAPS_URL =
+  "https://www.google.com/maps/place/Gaur+City+Center/@28.6055962,77.4272638,18z/data=!3m1!4b1!4m6!3m5!1s0x390cef1341438e9d:0x5f7dd3497a8f0d0a!8m2!3d28.605595!4d77.4279075!16s%2Fg%2F11qgsmqwhc?entry=ttu&g_ep=EgoyMDI2MTEyMi4wIKXMDSoASAFQAw%3D%3D";
+
 /* =========================================
    MAIN BIOTECHNOLOGY LAYOUT
 ========================================= */
@@ -939,103 +942,173 @@ export default function BioLayout() {
         <Outlet />
       </main>
 
-      {/* COMMON FOOTER */}
+<footer className="footer">
+  <div className="footer-main">
+    <div className="footer-container">
 
-      <footer className="footer">
-        <div className="footer-container">
-          <div>
-            <h3>Light Cells Solutions</h3>
-            <p>
-              Life Sciences and Information Technology Solutions
-              for organizations and laboratories.
-            </p>
-          </div>
+      {/* Company information */}
+      <div className="footer-office">
+        <Link
+          to="/"
+          className="footer-logo-link"
+          aria-label="LightCells Solutions home"
+        >
+          <img
+            src="/images/lightcells_logo.svg"
+            alt="LightCells Solutions"
+            className="footer-logo"
+          />
+        </Link>
 
-          <div>
-            <h4>Quick Links</h4>
+        <h4>LightCells Solutions</h4>
 
-            <p>
-              <Link to="/">Home</Link>
-            </p>
+        <p className="footer-address">
+          Flat No. 838, Plot No. GH-01,
+          <br />
+          8th Floor Gaur City Center,
+          <br />
+          Greater Noida West,
+          <br />
+          Uttar Pradesh – 201308, India
+        </p>
 
-            <p>
-              <Link to="/">Life Sciences</Link>
-            </p>
+        <a
+          className="footer-map-link"
+          href={GOOGLE_MAPS_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View on Google Maps <span>↗</span>
+        </a>
+      </div>
 
-            <p>
-              <Link to="/Information">
-                Information Technology
-              </Link>
-            </p>
+      {/* Solutions */}
+      <div className="footer-column">
+        <h4>Our Solutions</h4>
 
-            <p>
-              <Link to="/about">About</Link>
-            </p>
+        <ul>
+          
+          <li>
+            <Link to="/biotechnology/applications">Applications</Link>
+          </li>
+          <li>
+            <Link to="/biotechnology/equipment">Laboratory Equipment</Link>
+          </li>
+          <li>
+            <Link to="/biotechnology/products">Products</Link>
+          </li>
+          <li>
+            <Link to="/biotechnology/getaquote">Get A Quote</Link>
+          </li>
+        </ul>
+      </div>
 
-            {isBiotechnologySection && (
-              <>
-                <p>
-                  <Link to="/biotechnology/applications">
-                    Applications
-                  </Link>
-                </p>
+      {/* Company */}
+      <div className="footer-column">
+        <h4>Company</h4>
 
-                <p>
-                  <Link to="/biotechnology/equipment">
-                    Laboratory Equipment
-                  </Link>
-                </p>
+        <ul>
+          <li>
+            <Link to="/">LightCells Solutions</Link>
+          </li>
+          <li>
+            <Link to="/Information">Information Technology</Link>
+          </li>
 
-                <p>
-                  <Link to="/biotechnology/products">
-                    Products
-                  </Link>
-                </p>
+          <li>
+            <Link to="/contact">Contact Us</Link>
+          </li>
 
-                <p>
-                  <Link to="/biotechnology/getaquote">
-                    Get A Quote
-                  </Link>
-                </p>
-              </>
-            )}
+          <li>
+            <NavLink
+              to="/#advanced-scientific-divisions"
+              onClick={() =>
+                scrollToSection("advanced-scientific-divisions")
+              }
+            >
+              Services
+            </NavLink>
+          </li>
 
-            <p>
-              <Link to="/contact">Contact Us</Link>
-            </p>
-          </div>
+          <li>
+            <NavLink
+              to={
+                isInformationPage
+                  ? "/Information#it-about-section"
+                  : isBiotechnologySection
+                    ? "/#about-section"
+                    : "/about"
+              }
+              onClick={(event) => {
+                const targetId = isInformationPage
+                  ? "it-about-section"
+                  : isBiotechnologySection
+                    ? "about-section"
+                    : null;
 
-          <div>
-            <h4>Contact</h4>
+                if (
+                  targetId &&
+                  document.getElementById(targetId)
+                ) {
+                  event.preventDefault();
+                  scrollToSection(targetId);
+                }
+              }}
+            >
+              About
+            </NavLink>
+          </li>
+        </ul>
+      </div>
 
-            <p>
-              <a href="mailto:lightcellssolutions@gmail.com">
-                lightcellssolutions@gmail.com
-              </a>
-            </p>
+      {/* Contact */}
+      <div className="footer-column footer-connect">
+        <h4>Connect With Us</h4>
 
-            <p>
-              <a href="tel:+919711666358">
-                +91-9711666358
-              </a>
-            </p>
+        <p className="footer-connect-text">
+          Have a question or looking for the right solution?
+          Our team is here to help.
+        </p>
 
-            <p>
-              <a href="tel:+919999966358">
-                +91-9999966358
-              </a>
-            </p>
-          </div>
-        </div>
+        <a href="mailto:lightcellssolutions@gmail.com">
+          lightcellssolutions@gmail.com
+        </a>
 
-        <div className="copyright">
-          © {new Date().getFullYear()} Light Cells Solutions.
-          All Rights Reserved.
-        </div>
-      </footer>
+        <a href="mailto:support@lightcellssolutions.com">
+          support@lightcellssolutions.com
+        </a>
+
+        <a href="tel:+919711666358">
+          +91 97116 66358
+        </a>
+
+        <a href="tel:+919999966358">
+          +91 99999 66358
+        </a>
+
+        <Link to="/contact" className="footer-contact-button">
+          Get in Touch <span>↗</span>
+        </Link>
+      </div>
+
+    </div>
+  </div>
+
+  {/* Copyright */}
+  <div className="copyright">
+    <div className="copyright-inner">
+      <span>
+        © {new Date().getFullYear()} LightCells Solutions. All Rights Reserved.
+      </span>
+
+      <span className="copyright-tagline">
+        Science. Innovation. A Better Tomorrow.
+      </span>
+    </div>
+  </div>
+</footer>
 
       {/* MOBILE BOTTOM NAVIGATION */}
-
       <MobileBottomNav
         onMenuClick={() => setIsMenuOpen(true)}
       />

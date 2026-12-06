@@ -183,7 +183,7 @@ export default function BiotechnologyContact() {
 
                 <p className="panel-desc">
                   Fill out the details below. Our team responds
-                  within 4 business hours.
+                  within 2 business hours.
                 </p>
               </div>
 
