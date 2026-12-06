@@ -171,9 +171,11 @@ function GetAQuote() {
 
                 <div className="quote-form-grid">
 
-                  {/* FIRST NAME */}
+                  {/* FIRST NAME - REQUIRED */}
                   <div className="quote-field">
-                    <label htmlFor="firstName">First Name</label>
+                    <label htmlFor="firstName">
+                      First Name <span>*</span>
+                    </label>
 
                     <input
                       type="text"
@@ -183,10 +185,11 @@ function GetAQuote() {
                       value={formData.firstName}
                       onChange={handleChange}
                       maxLength={100}
+                      required
                     />
                   </div>
 
-                  {/* LAST NAME */}
+                  {/* LAST NAME - OPTIONAL */}
                   <div className="quote-field">
                     <label htmlFor="lastName">Last Name</label>
 
@@ -201,9 +204,11 @@ function GetAQuote() {
                     />
                   </div>
 
-                  {/* EMAIL */}
+                  {/* EMAIL - REQUIRED */}
                   <div className="quote-field quote-full-width">
-                    <label htmlFor="email">Email Address</label>
+                    <label htmlFor="email">
+                      Email Address <span>*</span>
+                    </label>
 
                     <input
                       type="email"
@@ -212,12 +217,15 @@ function GetAQuote() {
                       placeholder="Enter your email address"
                       value={formData.email}
                       onChange={handleChange}
+                      required
                     />
                   </div>
 
-                  {/* PHONE */}
+                  {/* PHONE - REQUIRED */}
                   <div className="quote-field quote-full-width">
-                    <label htmlFor="phone">Phone Number</label>
+                    <label htmlFor="phone">
+                      Phone Number <span>*</span>
+                    </label>
 
                     <input
                       type="tel"
@@ -226,10 +234,11 @@ function GetAQuote() {
                       placeholder="Enter your phone number"
                       value={formData.phone}
                       onChange={handlePhoneChange}
+                      required
                     />
                   </div>
 
-                  {/* COMPANY */}
+                  {/* COMPANY - OPTIONAL */}
                   <div className="quote-field quote-full-width">
                     <label htmlFor="company">
                       Company / Institution
@@ -374,7 +383,7 @@ function GetAQuote() {
                     </div>
                   </div>
 
-                  {/* OTHER PRODUCTS */}
+                  {/* OTHER PRODUCTS - OPTIONAL */}
                   <div className="quote-field quote-full-width">
                     <label htmlFor="otherProducts">
                       Other Products (Please specify)
