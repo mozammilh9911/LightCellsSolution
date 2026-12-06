@@ -183,11 +183,6 @@
     overflow: visible;
   }
 
-  /* HAMBURGER */
-
-  .bio-navbar.site-header:not(.centered-main-nav) .menu-toggle {
-    display: none !important;
-  }
 
   /* LOGO */
 
@@ -238,7 +233,7 @@
     margin: 0;
     padding: 10px 0;
 
-    gap: 14px 24px;
+    gap: 12px 24px;
 
     transform: none;
     list-style: none;
@@ -1138,4 +1133,129 @@
   backdrop-filter: none !important;
   -webkit-backdrop-filter: none !important;
   border-bottom: 1px solid #e2e8f0;
+}
+
+/* =========================================
+   DESKTOP HEADER
+   LOGO LEFT | TWO-ROW NAVIGATION | ACTIONS RIGHT
+========================================= */
+
+@media (min-width: 1025px) {
+
+  .bio-navbar.site-header:not(.centered-main-nav) {
+    display: grid !important;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: 30px;
+    min-height: 145px;
+    height: auto;
+    padding: 18px 60px;
+    overflow: visible;
+  }
+
+  /* HAMBURGER */
+
+  .bio-navbar.site-header:not(.centered-main-nav) .menu-toggle {
+    display: inline-flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  /* LOGO - VERTICAL CENTER */
+
+  .bio-navbar.site-header:not(.centered-main-nav) .logo {
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: start;
+    align-self: center;
+    height: fit-content;
+    margin: 0;
+    display: flex;
+    align-items: center;
+  }
+
+  .bio-navbar.site-header:not(.centered-main-nav) .logo > a {
+    display: flex;
+    align-items: center;
+  }
+
+  /* NAVIGATION - TWO ROWS */
+
+  .bio-navbar.site-header:not(.centered-main-nav) .desktop-navigation {
+    grid-column: 2;
+    grid-row: 1;
+    display: flex !important;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: center;
+    justify-content: flex-start;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 10px 0;
+    gap: 14px 24px;
+    transform: none;
+  }
+
+  .bio-navbar.site-header:not(.centered-main-nav)
+  .desktop-navigation > li {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+
+  /* FORCE SECOND ROW TO START AT GET A QUOTE */
+
+  .bio-navbar.site-header:not(.centered-main-nav)
+  .desktop-navigation > .nav-row-break {
+    display: block;
+    flex: 0 0 100%;
+    width: 100%;
+    height: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    pointer-events: none;
+  }
+
+  /* SEARCH + CONTACT - VERTICAL CENTER */
+
+  .bio-navbar.site-header:not(.centered-main-nav) .header-actions {
+    grid-column: 3;
+    grid-row: 1;
+    display: flex !important;
+    align-items: center;
+    justify-self: end;
+    align-self: center;
+    height: fit-content;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    position: relative;
+    z-index: 3000;
+  }
+
+  /* KEEP SEARCH BUTTON CENTERED */
+
+  .bio-navbar.site-header:not(.centered-main-nav) .bio-search {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+  }
+
+  .bio-navbar.site-header:not(.centered-main-nav) .bio-search-toggle {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* CONTACT BUTTON CENTERED */
+
+  .bio-navbar.site-header:not(.centered-main-nav) .header-contact {
+    align-self: center;
+    margin: 0;
+  }
 }
