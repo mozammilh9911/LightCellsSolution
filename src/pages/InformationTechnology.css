@@ -537,3 +537,354 @@
     flex-direction: column;
   }
 }
+
+/* =========================================================
+   COMPACT SPACING — INFORMATION TECHNOLOGY PAGE
+========================================================= */
+
+/* Main section spacing */
+
+.information-technology-page .it-intro-section {
+  padding: 48px 24px 52px;
+}
+
+.information-technology-page .it-intro-inner {
+  gap: 38px;
+}
+
+.information-technology-page .it-capabilities-section,
+.information-technology-page .it-web-services-section,
+.information-technology-page .it-industries-section,
+.information-technology-page .it-resources-section,
+.information-technology-page .it-delivery-section,
+.information-technology-page .it-faq-section {
+  padding-top: 52px;
+  padding-bottom: 56px;
+}
+
+/* Section headings */
+
+.information-technology-page .it-section-heading {
+  margin-bottom: 26px;
+}
+
+.information-technology-page .it-section-heading h2 {
+  margin: 9px 0 8px;
+}
+
+.information-technology-page .it-section-heading > p {
+  line-height: 1.65;
+}
+
+/* Intro section */
+
+.information-technology-page .it-intro-copy h2 {
+  margin: 10px 0;
+}
+
+.information-technology-page .it-intro-copy p {
+  line-height: 1.65;
+}
+
+.information-technology-page .it-overview-panel {
+  padding: 23px;
+}
+
+.information-technology-page .it-overview-panel h3 {
+  margin: 9px 0 8px;
+}
+
+.information-technology-page .it-overview-points {
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.information-technology-page .it-overview-points span {
+  padding-top: 8px;
+}
+
+/* Capabilities */
+
+.information-technology-page .it-capabilities-grid {
+  gap: 14px;
+}
+
+.information-technology-page .it-capability-item {
+  padding: 19px;
+}
+
+.information-technology-page .it-capability-item h3 {
+  margin: 12px 0 7px;
+}
+
+/* Web services */
+
+.information-technology-page .it-web-services-grid {
+  gap: 14px;
+}
+
+.information-technology-page .it-web-service-item {
+  padding: 19px;
+}
+
+.information-technology-page .it-web-service-item h3 {
+  margin: 12px 0 7px;
+}
+
+.information-technology-page .it-web-services-action {
+  margin-top: 22px;
+}
+
+/* Industries */
+
+.information-technology-page .it-industries-grid {
+  gap: 14px;
+}
+
+/* Resources */
+
+.information-technology-page .it-resources-grid {
+  gap: 14px;
+}
+
+.information-technology-page .it-resource-item {
+  padding: 19px;
+}
+
+.information-technology-page .it-resource-item h3 {
+  margin: 12px 0 7px;
+}
+
+.information-technology-page .it-resource-item p {
+  margin-bottom: 14px;
+}
+
+/* Delivery process */
+
+.information-technology-page .it-delivery-grid {
+  gap: 17px;
+}
+
+.information-technology-page .it-delivery-step {
+  padding-top: 15px;
+}
+
+.information-technology-page .it-delivery-step h3 {
+  margin: 8px 0 6px;
+}
+
+/* Context section */
+
+.information-technology-page .it-context-section {
+  padding: 48px 24px;
+}
+
+.information-technology-page .it-context-inner {
+  gap: 42px;
+}
+
+.information-technology-page .it-context-copy h2 {
+  margin: 10px 0;
+}
+
+.information-technology-page .it-context-list > div {
+  padding: 14px 0;
+}
+
+/* FAQ */
+
+.information-technology-page .it-faq-inner {
+  gap: 34px;
+}
+
+.information-technology-page .it-faq-list details {
+  padding: 14px 0;
+}
+
+.information-technology-page .it-faq-list details p {
+  margin-top: 9px;
+  line-height: 1.6;
+}
+
+/* Contact section */
+
+.information-technology-page .it-contact-band {
+  padding: 42px 24px;
+}
+
+.information-technology-page .it-contact-inner {
+  gap: 22px;
+}
+
+.information-technology-page .it-contact-inner h2 {
+  margin-top: 8px;
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .information-technology-page .it-intro-section {
+    padding: 42px 22px;
+  }
+
+  .information-technology-page .it-intro-inner {
+    gap: 25px;
+  }
+
+  .information-technology-page .it-capabilities-section,
+  .information-technology-page .it-web-services-section,
+  .information-technology-page .it-industries-section,
+  .information-technology-page .it-resources-section,
+  .information-technology-page .it-delivery-section,
+  .information-technology-page .it-faq-section {
+    padding-top: 44px;
+    padding-bottom: 46px;
+  }
+
+  .information-technology-page .it-context-section {
+    padding: 42px 22px;
+  }
+
+  .information-technology-page .it-faq-inner {
+    gap: 22px;
+  }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 640px) {
+
+  .information-technology-page .it-section-nav-inner {
+    min-height: 46px;
+    gap: 18px;
+    padding: 0 15px;
+  }
+
+  .information-technology-page .it-intro-section,
+  .information-technology-page .it-capabilities-section,
+  .information-technology-page .it-web-services-section,
+  .information-technology-page .it-industries-section,
+  .information-technology-page .it-resources-section,
+  .information-technology-page .it-delivery-section,
+  .information-technology-page .it-faq-section {
+    padding: 34px 16px;
+  }
+
+  .information-technology-page .it-intro-inner {
+    gap: 20px;
+  }
+
+  .information-technology-page .it-intro-copy h2,
+  .information-technology-page .it-section-heading h2,
+  .information-technology-page .it-context-copy h2,
+  .information-technology-page .it-contact-inner h2 {
+    font-size: 25px;
+  }
+
+  .information-technology-page .it-section-heading {
+    margin-bottom: 20px;
+  }
+
+  .information-technology-page .it-section-heading h2 {
+    margin: 8px 0;
+  }
+
+  .information-technology-page .it-overview-panel {
+    padding: 18px;
+  }
+
+  .information-technology-page .it-capabilities-grid,
+  .information-technology-page .it-web-services-grid,
+  .information-technology-page .it-industries-grid,
+  .information-technology-page .it-resources-grid,
+  .information-technology-page .it-delivery-grid {
+    gap: 12px;
+  }
+
+  .information-technology-page .it-capability-item,
+  .information-technology-page .it-web-service-item,
+  .information-technology-page .it-resource-item {
+    padding: 17px;
+  }
+
+  .information-technology-page .it-capability-item h3,
+  .information-technology-page .it-web-service-item h3,
+  .information-technology-page .it-resource-item h3 {
+    margin: 10px 0 6px;
+  }
+
+  .information-technology-page .it-context-section {
+    padding: 36px 16px;
+  }
+
+  .information-technology-page .it-context-inner {
+    gap: 22px;
+  }
+
+  .information-technology-page .it-context-list > div {
+    padding: 12px 0;
+  }
+
+  .information-technology-page .it-faq-inner {
+    gap: 18px;
+  }
+
+  .information-technology-page .it-faq-list details {
+    padding: 12px 0;
+  }
+
+  .information-technology-page .it-web-services-action {
+    margin-top: 18px;
+  }
+
+  .information-technology-page .it-contact-band {
+    padding: 34px 16px;
+  }
+
+  .information-technology-page .it-contact-inner {
+    gap: 16px;
+  }
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+  .information-technology-page .it-intro-section,
+  .information-technology-page .it-capabilities-section,
+  .information-technology-page .it-web-services-section,
+  .information-technology-page .it-industries-section,
+  .information-technology-page .it-resources-section,
+  .information-technology-page .it-delivery-section,
+  .information-technology-page .it-faq-section {
+    padding: 29px 13px;
+  }
+
+  .information-technology-page .it-intro-copy h2,
+  .information-technology-page .it-section-heading h2,
+  .information-technology-page .it-context-copy h2,
+  .information-technology-page .it-contact-inner h2 {
+    font-size: 23px;
+  }
+
+  .information-technology-page .it-capability-item,
+  .information-technology-page .it-web-service-item,
+  .information-technology-page .it-resource-item {
+    padding: 15px;
+  }
+
+  .information-technology-page .it-context-section {
+    padding: 30px 13px;
+  }
+
+  .information-technology-page .it-contact-band {
+    padding: 30px 13px;
+  }
+}

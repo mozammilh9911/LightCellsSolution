@@ -387,3 +387,314 @@
 		bottom: 78px;
 	}
 }
+
+/* =========================================================
+   COMPACT SPACING — CONTACT PAGE
+========================================================= */
+
+/* Main container */
+
+.contact-edge-page .edge-container {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* Header */
+
+.contact-page-header {
+  padding: 48px 0 65px;
+}
+
+.contact-page-header h1 {
+  margin: 14px 0 10px;
+}
+
+.contact-page-header p {
+  line-height: 1.6;
+}
+
+/* Category control panel */
+
+.contact-edge-page .catalog-control-panel {
+  margin-top: -28px;
+}
+
+.contact-control-bar {
+  gap: 14px;
+  padding: 18px;
+}
+
+.contact-edge-page .category-pills {
+  gap: 8px;
+}
+
+.contact-edge-page .pill-btn {
+  padding: 8px 12px;
+}
+
+/* Contact section */
+
+.edge-contact-section {
+  padding: 32px 0 48px;
+}
+
+.edge-contact-grid {
+  gap: 18px;
+}
+
+/* Contact form card */
+
+.modern-contact-card {
+  padding: 24px;
+}
+
+.card-header-box {
+  margin-bottom: 18px;
+}
+
+.panel-title {
+  margin: 6px 0;
+}
+
+.panel-desc {
+  line-height: 1.5;
+}
+
+/* Form */
+
+.edge-contact-form {
+  gap: 14px;
+}
+
+.contact-edge-page .form-row {
+  gap: 12px;
+}
+
+.contact-edge-page .form-field {
+  gap: 6px;
+}
+
+.contact-edge-page .form-field input,
+.contact-edge-page .form-field textarea,
+.contact-edge-page .form-field select {
+  padding: 10px 12px;
+}
+
+.full-width-btn,
+.help-submit-btn {
+  padding: 11px 16px;
+}
+
+/* Submission message */
+
+.submission-banner {
+  margin-bottom: 14px;
+  padding: 11px 13px;
+}
+
+/* Contact information */
+
+.facility-info-stack {
+  gap: 14px;
+}
+
+.quick-info-box {
+  padding: 6px 18px;
+}
+
+.info-item {
+  gap: 10px;
+  padding: 14px 0;
+}
+
+.info-item h4 {
+  margin-bottom: 4px;
+}
+
+.info-item p {
+  line-height: 1.5;
+}
+
+/* Map */
+
+.map-placeholder-card {
+  min-height: 165px;
+  padding: 18px;
+}
+
+.map-overlay-content h4 {
+  margin: 6px 0 3px;
+}
+
+/* Floating help */
+
+.help-popup-card {
+  padding: 17px;
+}
+
+.help-header {
+  margin-bottom: 12px;
+}
+
+.help-popup-card form {
+  gap: 11px;
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 760px) {
+
+  .contact-page-header {
+    padding: 40px 0 58px;
+  }
+
+  .contact-page-header h1 {
+    font-size: 32px;
+  }
+
+  .edge-contact-section {
+    padding: 28px 0 40px;
+  }
+
+  .edge-contact-grid {
+    gap: 16px;
+  }
+
+  .modern-contact-card {
+    padding: 20px;
+  }
+
+  .contact-control-bar {
+    padding: 16px;
+  }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+  .contact-edge-page .edge-container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .contact-page-header {
+    padding: 32px 0 50px;
+  }
+
+  .contact-page-header h1 {
+    font-size: 28px;
+    line-height: 1.2;
+    margin: 12px 0 9px;
+  }
+
+  .contact-page-header p {
+    font-size: 15px;
+    line-height: 1.55;
+  }
+
+  .contact-edge-page .catalog-control-panel {
+    margin-top: -22px;
+  }
+
+  .contact-control-bar {
+    gap: 12px;
+    padding: 14px;
+  }
+
+  .contact-edge-page .category-pills {
+    gap: 7px;
+  }
+
+  .contact-edge-page .pill-btn {
+    padding: 8px 11px;
+    font-size: 12px;
+  }
+
+  .edge-contact-section {
+    padding: 24px 0 32px;
+  }
+
+  .modern-contact-card {
+    padding: 17px;
+  }
+
+  .card-header-box {
+    margin-bottom: 15px;
+  }
+
+  .panel-title {
+    font-size: 21px;
+  }
+
+  .edge-contact-form {
+    gap: 12px;
+  }
+
+  .contact-edge-page .form-field input,
+  .contact-edge-page .form-field textarea,
+  .contact-edge-page .form-field select {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .quick-info-box {
+    padding: 5px 15px;
+  }
+
+  .info-item {
+    padding: 12px 0;
+  }
+
+  .map-placeholder-card {
+    min-height: 145px;
+    padding: 15px;
+  }
+
+  .floating-help-btn {
+    width: 48px;
+    height: 48px;
+  }
+
+  .help-popup-card {
+    padding: 15px;
+  }
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 360px) {
+
+  .contact-page-header h1 {
+    font-size: 25px;
+  }
+
+  .modern-contact-card {
+    padding: 14px;
+  }
+
+  .contact-control-bar {
+    padding: 12px;
+  }
+
+  .contact-edge-page .pill-btn {
+    padding: 7px 9px;
+    font-size: 11px;
+  }
+
+  .info-item {
+    grid-template-columns: 32px minmax(0, 1fr);
+    gap: 9px;
+  }
+
+  .info-icon {
+    width: 32px;
+    height: 32px;
+  }
+}

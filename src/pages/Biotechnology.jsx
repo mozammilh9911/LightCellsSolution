@@ -10,64 +10,52 @@ import Carousel from "./Carousel";
 
 const BIOTECH_FEATURED_PRODUCTS = [
   {
-    id: 1,
-    name: "Research Antibodies",
-    category: "Antibodies",
-    tag: "Antibody Reagents",
-    description:
-      "Monoclonal and polyclonal antibody options for immunoassays, detection, and laboratory research.",
-    image:
-      "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=600&q=80",
+    "id": 1,
+    "name": "Multichannel Pipette",
+    "category": "Plastic Labware",
+    "tag": "Pipettes",
+    "description": "Multichannel pipette designed for accurate liquid handling in laboratory applications.",
+    "image": "/images/products/01-multichannel-pipette.png"
   },
   {
-    id: 2,
-    name: "Assay Kits",
-    category: "Assay Kits",
-    tag: "Research Applications",
-    description:
-      "Ready-to-use assay formats for routine measurements and research workflows.",
-    image:
-      "https://images.pexels.com/photos/2280571/pexels-photo-2280571.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "id": 2,
+    "name": "Variable Volume Micro Pipette",
+    "category": "Plastic Labware",
+    "tag": "Pipettes",
+    "description": "Adjustable volume micropipette for precise liquid measurement and dispensing.",
+    "image": "/images/products/02-variable-volume-micro-pipette.png"
   },
   {
-    id: 3,
-    name: "Cell Culture Media",
-    category: "Cell Culture & Media",
-    tag: "Cell Culture",
-    description:
-      "Culture media and related essentials for routine cell growth and maintenance workflows.",
-    image:
-      "https://images.pexels.com/photos/2280547/pexels-photo-2280547.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "id": 3,
+    "name": "Pipette Pump",
+    "category": "Plastic Labware",
+    "tag": "Pipettes",
+    "description": "Laboratory pipette pump for controlled liquid transfer.",
+    "image": "/images/products/03-pipette-pump.png"
   },
   {
-    id: 4,
-    name: "ELISA Kits",
-    category: "ELISA Kits",
-    tag: "Immunoassays",
-    description:
-      "Immunoassay kits for target detection and quantitative laboratory analysis.",
-    image:
-      "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=600&q=80",
+    "id": 4,
+    "name": "Pasture Pipette",
+    "category": "Plastic Labware",
+    "tag": "Pipettes",
+    "description": "Disposable pipette for transferring small quantities of liquids.",
+    "image": "/images/products/04-pasture-pipette.png"
   },
   {
-    id: 5,
-    name: "Laboratory Equipment",
-    category: "Laboratory Equipment",
-    tag: "Lab Instruments",
-    description:
-      "Equipment options for sample preparation, measurement, and everyday laboratory operations.",
-    image:
-      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=600&q=80",
+    "id": 5,
+    "name": "Petri Dish Disposable (Round Shape)",
+    "category": "Plastic Labware",
+    "tag": "Petri Dishes",
+    "description": "Disposable round petri dish for laboratory culture and sample testing.",
+    "image": "/images/products/05-petri-dish-disposable-round-shape.png"
   },
   {
-    id: 6,
-    name: "Molecular Biology Reagents",
-    category: "Molecular Biology Reagents",
-    tag: "Molecular Biology",
-    description:
-      "Reagents and kits for nucleic acid preparation, amplification, and related workflows.",
-    image:
-      "https://images.pexels.com/photos/3735709/pexels-photo-3735709.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "id": 6,
+    "name": "Petri Dish Disposable (Square Shape)",
+    "category": "Plastic Labware",
+    "tag": "Petri Dishes",
+    "description": "Disposable square petri dish for laboratory culture applications.",
+    "image": "/images/products/06-petri-dish-disposable-square-shape.png"
   },
 ];
 
@@ -82,8 +70,8 @@ const SOLUTIONS_CARDS_DATA = [
     description:
       "Antibody options for immunoassays, target detection, and laboratory research.",
     images: [
-      "https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=600&q=80",
-      "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=600&q=80",
+      "/images/categories/research-antibodies.avif",
+      "/images/categories/research-antibodies.avif",
     ],
   },
   {
@@ -92,8 +80,8 @@ const SOLUTIONS_CARDS_DATA = [
     description:
       "Assay formats for routine measurements and life science research.",
     images: [
-      "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=600&q=80",
-      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=600&q=80",
+      "/images/categories/assay-kits.webp",
+      "/images/categories/assay-kits.webp",
     ],
   },
   {
@@ -102,8 +90,8 @@ const SOLUTIONS_CARDS_DATA = [
     description:
       "Media and related supplies for cell culture workflows.",
     images: [
-      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=600&q=80",
-      "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=600&q=80",
+      "/images/categories/cell-culture-media.webp",
+      "/images/categories/cell-culture-media.webp",
     ],
   },
   {
@@ -112,8 +100,8 @@ const SOLUTIONS_CARDS_DATA = [
     description:
       "ELISA formats for target detection and quantitative analysis.",
     images: [
-      "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=600&q=80",
-      "https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=600&q=80",
+      "/images/categories/elisa-kits.jpg",
+      "/images/categories/elisa-kits.jpg",
     ],
   },
   {
@@ -122,8 +110,8 @@ const SOLUTIONS_CARDS_DATA = [
     description:
       "Equipment options for sample preparation, measurement, and routine lab work.",
     images: [
-      "https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&w=600&q=80",
-      "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=600&q=80",
+      "/images/categories/laboratory-equipment.jpg",
+      "/images/categories/laboratory-equipment.jpg",
     ],
   },
   {
@@ -132,8 +120,8 @@ const SOLUTIONS_CARDS_DATA = [
     description:
       "Reagents and kits for nucleic acid preparation and molecular biology workflows.",
     images: [
-      "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=600&q=80",
-      "https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&fit=crop&w=600&q=80",
+      "/images/categories/molecular-biology-reagents.png",
+      "/images/categories/molecular-biology-reagents.png",
     ],
   },
   {
@@ -142,8 +130,8 @@ const SOLUTIONS_CARDS_DATA = [
     description:
       "Protein and enzyme reagents for biochemical assays and research.",
     images: [
-      "https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&fit=crop&w=600&q=80",
-      "https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&w=600&q=80",
+      "/images/categories/proteins-enzymes.avif",
+      "/images/categories/proteins-enzymes.avif",
     ],
   },
   {
@@ -152,8 +140,9 @@ const SOLUTIONS_CARDS_DATA = [
     description:
       "Discuss custom synthesis, assay support, and project-specific laboratory needs.",
     images: [
-      "https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&w=600&q=80",
-      "https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&w=600&q=80",
+      "/images/categories/custom-services.png",
+            "/images/categories/custom-services.png",
+
     ],
   },
 ];
@@ -340,7 +329,7 @@ export default function Biotechnology() {
             <h2>Our Featured Products</h2>
 
             <p>
-              Browse antibodies, assay kits, cell culture supplies, molecular
+               Antibodies, assay kits, cell culture supplies, molecular
               reagents, proteins, and laboratory essentials.
             </p>
           </div>

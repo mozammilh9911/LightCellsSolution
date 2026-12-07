@@ -1207,3 +1207,329 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* =========================================================
+   COMPACT PAGE SPACING — BIOTECHNOLOGY
+   Add at the END of Biotechnology.css
+========================================================= */
+
+/* Global section spacing */
+
+.biotechnology-page .section-header {
+  margin-bottom: 28px;
+}
+
+.biotechnology-page .section-header h2 {
+  margin-bottom: 12px;
+}
+
+.biotechnology-page .section-header p {
+  line-height: 1.65;
+  margin-bottom: 8px;
+}
+
+/* About section */
+
+.biotechnology-page .about-section {
+  padding: 55px 24px;
+}
+
+.biotechnology-page .about-section h2 {
+  margin-bottom: 16px;
+}
+
+.biotechnology-page .about-section p {
+  margin-bottom: 10px;
+  line-height: 1.75;
+}
+
+.biotechnology-page .about-quote {
+  margin-top: 20px;
+  padding: 15px 20px;
+}
+
+/* Featured products */
+
+.biotechnology-page .products-section {
+  padding: 55px 0;
+}
+
+.biotechnology-page .edge-product-grid {
+  gap: 20px;
+}
+
+.biotechnology-page .card-content-box {
+  padding: 18px 19px 13px;
+}
+
+.biotechnology-page .category-tag {
+  margin-bottom: 7px;
+}
+
+.biotechnology-page .product-title {
+  margin-bottom: 8px;
+}
+
+.biotechnology-page .card-action-bar {
+  padding: 0 19px 17px;
+}
+
+/* Product category solutions */
+
+.biotechnology-page .solutions-cards-section {
+  padding: 55px 0;
+}
+
+.biotechnology-page .solutions-section-heading {
+  margin-bottom: 28px;
+}
+
+.biotechnology-page .solutions-main-title {
+  margin-bottom: 10px;
+}
+
+.biotechnology-page .solutions-grid {
+  gap: 18px;
+}
+
+.biotechnology-page .card-bottom-body {
+  padding: 17px;
+}
+
+.biotechnology-page .card-title-text {
+  margin-bottom: 7px;
+}
+
+.biotechnology-page .card-bottom-body p {
+  margin-bottom: 15px;
+}
+
+/* Advanced scientific divisions */
+
+.biotechnology-page .stylish-boxes-section {
+  padding: 55px 0;
+}
+
+.biotechnology-page .stylish-boxes-grid {
+  gap: 18px;
+}
+
+.biotechnology-page .stylish-grid-box {
+  padding: 20px 18px;
+}
+
+.biotechnology-page .stylish-box-desc {
+  margin-top: 12px;
+  line-height: 1.6;
+}
+
+/* Services */
+
+.biotechnology-page .services-section {
+  padding: 55px 24px;
+}
+
+.biotechnology-page .services-section > h2 {
+  margin-bottom: 28px;
+}
+
+.biotechnology-page .services-grid {
+  gap: 18px;
+}
+
+.biotechnology-page .service-card {
+  padding: 22px 20px;
+}
+
+.biotechnology-page .service-card h3 {
+  margin-bottom: 10px;
+}
+
+.biotechnology-page .service-card p {
+  margin-bottom: 15px;
+}
+
+/* CTA section */
+
+.biotechnology-page .cta-section {
+  padding: 52px 24px;
+}
+
+.biotechnology-page .cta-section h2 {
+  margin-bottom: 11px;
+}
+
+.biotechnology-page .cta-section p {
+  margin-bottom: 20px;
+}
+
+/* =========================================================
+   TABLET SPACING
+========================================================= */
+
+@media (max-width: 768px) {
+
+  .biotechnology-page .about-section,
+  .biotechnology-page .products-section,
+  .biotechnology-page .solutions-cards-section,
+  .biotechnology-page .stylish-boxes-section,
+  .biotechnology-page .services-section {
+    padding-top: 42px;
+    padding-bottom: 42px;
+  }
+
+  .biotechnology-page .section-header {
+    margin-bottom: 24px;
+  }
+
+  .biotechnology-page .solutions-section-heading {
+    margin-bottom: 24px;
+  }
+
+  .biotechnology-page .services-section > h2 {
+    margin-bottom: 24px;
+  }
+
+  .biotechnology-page .cta-section {
+    padding: 45px 20px;
+  }
+
+  .biotechnology-page .edge-product-grid,
+  .biotechnology-page .solutions-grid,
+  .biotechnology-page .stylish-boxes-grid,
+  .biotechnology-page .services-grid {
+    gap: 16px;
+  }
+}
+
+/* =========================================================
+   MOBILE SPACING
+========================================================= */
+
+@media (max-width: 640px) {
+
+  .biotechnology-page .about-section,
+  .biotechnology-page .products-section,
+  .biotechnology-page .solutions-cards-section,
+  .biotechnology-page .stylish-boxes-section,
+  .biotechnology-page .services-section {
+    padding-top: 34px;
+    padding-bottom: 34px;
+  }
+
+  .biotechnology-page .solutions-container {
+    width: calc(100% - 28px);
+  }
+
+  .biotechnology-page .section-header {
+    margin-bottom: 20px;
+  }
+
+  .biotechnology-page .section-header h2 {
+    margin-bottom: 9px;
+  }
+
+  .biotechnology-page .section-header p {
+    line-height: 1.6;
+  }
+
+  .biotechnology-page .about-section {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .biotechnology-page .about-section p {
+    margin-bottom: 9px;
+    line-height: 1.65;
+  }
+
+  .biotechnology-page .about-quote {
+    margin-top: 15px;
+    padding: 13px 15px;
+    font-size: 14px;
+  }
+
+  .biotechnology-page .solutions-section-heading {
+    margin-bottom: 20px;
+  }
+
+  .biotechnology-page .edge-product-grid,
+  .biotechnology-page .solutions-grid,
+  .biotechnology-page .stylish-boxes-grid,
+  .biotechnology-page .services-grid {
+    gap: 14px;
+  }
+
+  .biotechnology-page .card-content-box {
+    padding: 16px;
+  }
+
+  .biotechnology-page .card-action-bar {
+    padding: 0 16px 15px;
+  }
+
+  .biotechnology-page .card-bottom-body {
+    padding: 16px;
+  }
+
+  .biotechnology-page .stylish-grid-box {
+    padding: 17px 16px;
+  }
+
+  .biotechnology-page .stylish-box-desc {
+    margin-top: 10px;
+  }
+
+  .biotechnology-page .services-section {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .biotechnology-page .services-section > h2 {
+    margin-bottom: 20px;
+  }
+
+  .biotechnology-page .service-card {
+    padding: 18px;
+  }
+
+  .biotechnology-page .cta-section {
+    padding: 38px 18px;
+  }
+
+  .biotechnology-page .cta-section p {
+    margin-bottom: 17px;
+  }
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+  .biotechnology-page .about-section,
+  .biotechnology-page .products-section,
+  .biotechnology-page .solutions-cards-section,
+  .biotechnology-page .stylish-boxes-section,
+  .biotechnology-page .services-section {
+    padding-top: 29px;
+    padding-bottom: 29px;
+  }
+
+  .biotechnology-page .solutions-container {
+    width: calc(100% - 24px);
+  }
+
+  .biotechnology-page .stylish-grid-box {
+    padding: 15px;
+  }
+
+  .biotechnology-page .service-card {
+    padding: 16px;
+  }
+
+  .biotechnology-page .cta-section {
+    padding: 32px 15px;
+  }
+}
