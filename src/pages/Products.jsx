@@ -427,6 +427,7 @@ export default function ProductsPage() {
                     min="1"
                     step="1"
                     defaultValue="1"
+                    required
                   />
                 </div>
 

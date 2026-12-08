@@ -701,7 +701,7 @@
   height: 58px;
   border: none;
   border-radius: 50%;
-  background: linear-gradient(135deg, #2563eb, #0891b2);
+  background: linear-gradient(135deg, #2563eb, #10b981);
   color: #ffffff;
   font-size: 25px;
   box-shadow: 0 7px 22px rgba(37, 99, 235, 0.3);
@@ -720,9 +720,9 @@
   position: fixed;
   z-index: 1001;
   right: 25px;
-  bottom: 96px;
+  bottom: 90px;
   width: min(370px, calc(100vw - 32px));
-  max-height: min(620px, calc(100vh - 130px));
+  max-height: min(620px, calc(100vh - 270px));
   padding: 24px;
   overflow-y: auto;
   border: 1px solid #e2e8f0;
@@ -807,7 +807,7 @@
   padding: 11px 16px;
   border: none;
   border-radius: 10px;
-  background: linear-gradient(135deg, #2563eb, #0891b2);
+  background: linear-gradient(135deg, #2563eb, #10b981);
   color: #ffffff;
   font-size: 13px;
   font-weight: 750;
@@ -1131,12 +1131,7 @@
     height: 52px;
   }
 
-  .biotechnology-page .help-popup-card {
-    right: 12px;
-    bottom: 80px;
-    width: calc(100vw - 24px);
-    padding: 20px;
-  }
+  
 
   .biotechnology-page .glass-modal-backdrop {
     align-items: flex-start;

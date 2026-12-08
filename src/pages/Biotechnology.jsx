@@ -608,7 +608,7 @@ export default function Biotechnology() {
             }}
           >
             <div className="form-field">
-              <label>Your Name</label>
+              <label>Your Name *</label>
 
               <input
                 type="text"
@@ -618,7 +618,7 @@ export default function Biotechnology() {
             </div>
 
             <div className="form-field">
-              <label>Email Address</label>
+              <label>Email Address *</label>
 
               <input
                 type="email"
@@ -632,7 +632,6 @@ export default function Biotechnology() {
 
               <textarea
                 rows="3"
-                required
                 placeholder="Tell us about the products or support you are looking for..."
               ></textarea>
             </div>
@@ -684,7 +683,7 @@ export default function Biotechnology() {
               }}
             >
               <div className="form-field">
-                <label>Your Name</label>
+                <label>Your Name *</label>
 
                 <input
                   type="text"
@@ -694,7 +693,7 @@ export default function Biotechnology() {
               </div>
 
               <div className="form-field">
-                <label>Contact Email / Phone</label>
+                <label>Contact Email / Phone *</label>
 
                 <input
                   type="text"
