@@ -17,7 +17,7 @@ const SLIDES = [
   {
     id: 2,
     tag: "LABORATORY INFORMATICS",
-    title: "Bring samples, records, and workflows together",
+    title: "Unify samples, records & workflows",
     description: "Explore LIMS, ELN, and scientific data management options designed to organize laboratory information and routine processes.",
     image: "https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&w=1600&q=80",
     primaryBtnText: "View LIMS",
