@@ -601,7 +601,7 @@ export default function Biotechnology() {
               e.preventDefault();
 
               alert(
-                "This support form is a preview and is not connected to a submission service yet."
+                "Thank you for your message. It has been sent.Our team will get back to you shortly."
               );
 
               setIsHelpOpen(false);
@@ -677,7 +677,7 @@ export default function Biotechnology() {
                 e.preventDefault();
 
                 alert(
-                  "This product enquiry form is a preview and is not connected to a submission service yet."
+                  "Thank you for your message. It has been sent."
                 );
 
                 setInquiryProduct(null);

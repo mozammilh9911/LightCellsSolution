@@ -28,10 +28,7 @@
   min-height: 350px;
   padding: 70px 7%;
   background: linear-gradient(
-    115deg,
-    #eaf7f2 0%,
-    #f5faf8 55%,
-    #e8f4ef 100%
+   245deg, #eaf7f2 0%, #cbcfd1 55%, #f3f9f600 100%
   );
 }
 
@@ -44,7 +41,7 @@
 .quote-eyebrow {
   display: inline-block;
   margin-bottom: 18px;
-  color: #159b78;
+  color: #94a3b8;
   font-size: 14px;
   font-weight: 750;
   letter-spacing: 2px;
@@ -59,7 +56,7 @@
 }
 
 .quote-hero h1 span {
-  color: #159b78;
+  color: darkgray;
 }
 
 .quote-hero-content > p {
@@ -81,7 +78,7 @@
 }
 
 .quote-breadcrumb a {
-  color: #159b78;
+  color: #6675ce;
   text-decoration: none;
 }
 
@@ -120,7 +117,7 @@
 .quote-section-label {
   display: inline-block;
   margin-bottom: 18px;
-  color: #159b78;
+  color: #3b6881;
   font-size: 18px;
   font-weight: 800;
   letter-spacing: 2.2px;
@@ -135,7 +132,7 @@
 }
 
 .quote-intro h2 span {
-  color: #159b78;
+  color: #3840b8;
 }
 
 .quote-intro p {
@@ -286,7 +283,7 @@
   padding: 12px 20px;
   border: none;
   border-radius: 8px;
-  background: #159b78;
+  background: linear-gradient(135deg, rgb(37, 99, 235) 0%, rgb(16, 185, 129) 100%);
   color: #ffffff;
   font-family: inherit;
   font-size: 19px;
@@ -297,7 +294,8 @@
 }
 
 .quote-submit-button:hover {
-  background: #087c61;
+    background: linear-gradient(135deg, rgb(37, 99, 235) 0%, rgb(16, 185, 129) 100%);
+
   transform: translateY(-2px);
 }
 

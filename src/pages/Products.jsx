@@ -419,7 +419,7 @@ export default function ProductsPage() {
                 </div>
 
                 <div className="form-field">
-                  <label htmlFor="inquiry-quantity">Target Quantity *</label>
+                  <label htmlFor="inquiry-quantity">Target Quantity </label>
                   <input
                     id="inquiry-quantity"
                     name="quantity"
@@ -427,7 +427,6 @@ export default function ProductsPage() {
                     min="1"
                     step="1"
                     defaultValue="1"
-                    required
                   />
                 </div>
 
