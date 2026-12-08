@@ -209,7 +209,7 @@ export default function Maintenance() {
   <div className="section-header">
     <h2>About Our Maintenance & Technical Services</h2>
     <p>
-      Light Cells Solutions is a technology-backed service platform that connects 
+      LightCells Solutions is a technology-backed service platform that connects 
       research facilities, laboratories, and enterprises with certified technical 
       experts for equipment servicing, system calibration, and infrastructure support.
     </p>
@@ -245,7 +245,7 @@ export default function Maintenance() {
     </div>
 
     <blockquote className="about-quote">
-      Ensuring reliability, protecting precision — that’s Light Cells Solutions.
+      Ensuring reliability, protecting precision — that’s LightCells Solutions.
     </blockquote>
   </div>
 </section>

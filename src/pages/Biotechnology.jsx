@@ -297,7 +297,7 @@ export default function Biotechnology() {
           <h2>About Our Life Sciences Division</h2>
 
           <p>
-            Welcome to Light Cells Solutions, your trusted partner at the
+            Welcome to LightCells Solutions, your trusted partner at the
             intersection of advanced technology and life sciences. We drive
             innovation and excellence by delivering cutting-edge digital
             platforms, smart laboratory equipment, and specialized technical
@@ -313,7 +313,7 @@ export default function Biotechnology() {
           </p>
 
           <blockquote className="about-quote">
-            Empowering technology, advancing science — that’s Light Cells
+            Empowering technology, advancing science — that’s LightCells
             Solutions.
           </blockquote>
         </div>

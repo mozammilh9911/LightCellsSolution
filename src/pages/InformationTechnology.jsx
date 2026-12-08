@@ -243,7 +243,7 @@ export default function InformationTechnology() {
             <span className="it-section-label">About Our IT Division</span>
             <h2>Technology should make the important work easier.</h2>
             <p>
-              Welcome to Light Cells Solutions. Our Information Technology division is dedicated to crafting robust, high-performance digital solutions tailored to modern organizational workflows. We help teams plan, build, and optimize the digital tools behind their services, operations, and customer experiences.
+              Welcome to LightCells Solutions. Our Information Technology division is dedicated to crafting robust, high-performance digital solutions tailored to modern organizational workflows. We help teams plan, build, and optimize the digital tools behind their services, operations, and customer experiences.
             </p>
             <p>
               From initial architectural concepts to full-scale deployment and continuous maintenance, our work starts with your goals and the systems already in place — bridging complex requirements with reliable execution.
@@ -262,7 +262,7 @@ export default function InformationTechnology() {
               <span>Support and ongoing updates</span>
             </div>
             <blockquote className="about-quote" style={{ marginTop: "20px", fontSize: "0.95rem" }}>
-              Empowering technology, advancing science — that’s Light Cells Solutions.
+              Empowering technology, advancing science — that’s LightCells Solutions.
             </blockquote>
           </aside>
         </div>

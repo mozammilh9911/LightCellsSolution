@@ -93,7 +93,7 @@ export default function About() {
         <div className="about-section-heading">
           <span className="about-eyebrow">OUR DIVISIONS</span>
           <h2>Two areas of expertise. One connected partner.</h2>
-          <p>Explore the teams and capabilities behind Light Cells Solutions.</p>
+          <p>Explore the teams and capabilities behind LightCells Solutions.</p>
         </div>
 
         <div className="about-divisions-grid">

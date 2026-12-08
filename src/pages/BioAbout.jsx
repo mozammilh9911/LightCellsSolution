@@ -7,10 +7,10 @@ export default function BioAbout() {
       {/* Page Header Banner */}
       <section className="about-hero">
         <div className="about-hero-content">
-          <span className="about-tag">About Light Cells Solutions</span>
+          <span className="about-tag">About LightCells Solutions</span>
           <h1>Practical technology for better laboratory workflows</h1>
           <p>
-            Light Cells Solutions brings together laboratory informatics, life
+            LightCells Solutions brings together laboratory informatics, life
             science products, and technical support for research, academic, and
             industry teams.
           </p>
